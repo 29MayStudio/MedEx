@@ -5615,7 +5615,7 @@
   },
   {
     "brand_name": "Alaxen",
-    "power": "0.25 mg",
+    "power": "0.5 mg",
     "generic_names": [
       "Alprazolam"
     ],
@@ -5624,7 +5624,7 @@
   },
   {
     "brand_name": "Alaxen",
-    "power": "0.5 mg",
+    "power": "0.25 mg",
     "generic_names": [
       "Alprazolam"
     ],
@@ -6125,16 +6125,6 @@
   },
   {
     "brand_name": "Alcot",
-    "power": "400 mg+80 mg",
-    "generic_names": [
-      "Sulphamethoxazole",
-      "Trimethoprim"
-    ],
-    "manufacturer": "Pacific Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Alcot",
     "power": "(200 mg+40 mg)/5 ml",
     "generic_names": [
       "Sulphamethoxazole",
@@ -6142,6 +6132,16 @@
     ],
     "manufacturer": "Pacific Pharmaceuticals Ltd.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Alcot",
+    "power": "400 mg+80 mg",
+    "generic_names": [
+      "Sulphamethoxazole",
+      "Trimethoprim"
+    ],
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Alcox",
@@ -6244,7 +6244,7 @@
   },
   {
     "brand_name": "Aldopa",
-    "power": "100 mg+10 mg",
+    "power": "250 mg+25 mg",
     "generic_names": [
       "Levodopa",
       "Carbidopa"
@@ -6254,7 +6254,7 @@
   },
   {
     "brand_name": "Aldopa",
-    "power": "250 mg+25 mg",
+    "power": "100 mg+10 mg",
     "generic_names": [
       "Levodopa",
       "Carbidopa"
@@ -6309,7 +6309,7 @@
   },
   {
     "brand_name": "Alendon",
-    "power": "70 mg",
+    "power": "10 mg",
     "generic_names": [
       "Alendronic acid"
     ],
@@ -6318,7 +6318,7 @@
   },
   {
     "brand_name": "Alendon",
-    "power": "10 mg",
+    "power": "70 mg",
     "generic_names": [
       "Alendronic acid"
     ],
@@ -6534,7 +6534,7 @@
   },
   {
     "brand_name": "Alexa",
-    "power": "4000 Anti-Xa IU/0.4 ml",
+    "power": "8000 Anti-Xa IU/0.8 ml",
     "generic_names": [
       "Enoxaparin Sodium"
     ],
@@ -6552,7 +6552,7 @@
   },
   {
     "brand_name": "Alexa",
-    "power": "8000 Anti-Xa IU/0.8 ml",
+    "power": "4000 Anti-Xa IU/0.4 ml",
     "generic_names": [
       "Enoxaparin Sodium"
     ],
@@ -6907,17 +6907,6 @@
   },
   {
     "brand_name": "Algicid Plus",
-    "power": "(500 mg+267 mg+160 mg)/10 ml",
-    "generic_names": [
-      "Sodium Alginate",
-      "Sodium Bicarbonate",
-      "Calcium Carbonate"
-    ],
-    "manufacturer": "Incepta Pharmaceuticals Ltd.",
-    "dosage_form": "Oral Suspension"
-  },
-  {
-    "brand_name": "Algicid Plus",
     "power": "250 mg+133.5 mg+80 mg",
     "generic_names": [
       "Sodium Alginate",
@@ -6926,6 +6915,17 @@
     ],
     "manufacturer": "Incepta Pharmaceuticals Ltd.",
     "dosage_form": "Chewable Tablet"
+  },
+  {
+    "brand_name": "Algicid Plus",
+    "power": "(500 mg+267 mg+160 mg)/10 ml",
+    "generic_names": [
+      "Sodium Alginate",
+      "Sodium Bicarbonate",
+      "Calcium Carbonate"
+    ],
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "Oral Suspension"
   },
   {
     "brand_name": "Algicon",
@@ -7008,7 +7008,7 @@
   },
   {
     "brand_name": "Algirex",
-    "power": "60 mg",
+    "power": "120 mg",
     "generic_names": [
       "Etoricoxib"
     ],
@@ -7026,7 +7026,7 @@
   },
   {
     "brand_name": "Algirex",
-    "power": "120 mg",
+    "power": "60 mg",
     "generic_names": [
       "Etoricoxib"
     ],
@@ -7115,12 +7115,12 @@
   },
   {
     "brand_name": "Alice",
-    "power": "6 mg",
+    "power": "0.5%",
     "generic_names": [
-      "Ivermectin (Tablet)"
+      "Ivermectin (Topical)"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Lotion"
   },
   {
     "brand_name": "Alice",
@@ -7133,12 +7133,12 @@
   },
   {
     "brand_name": "Alice",
-    "power": "0.5%",
+    "power": "6 mg",
     "generic_names": [
-      "Ivermectin (Topical)"
+      "Ivermectin (Tablet)"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Lotion"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Alimag",
@@ -7511,21 +7511,21 @@
   },
   {
     "brand_name": "Allertin",
-    "power": "12.5 mg/5 ml",
-    "generic_names": [
-      "Bilastine"
-    ],
-    "manufacturer": "Navana Pharmaceuticals Ltd.",
-    "dosage_form": "Oral Solution"
-  },
-  {
-    "brand_name": "Allertin",
     "power": "20 mg",
     "generic_names": [
       "Bilastine"
     ],
     "manufacturer": "Navana Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Allertin",
+    "power": "12.5 mg/5 ml",
+    "generic_names": [
+      "Bilastine"
+    ],
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "dosage_form": "Oral Solution"
   },
   {
     "brand_name": "Allertin ODT",
@@ -7818,7 +7818,7 @@
   },
   {
     "brand_name": "Aloglip",
-    "power": "12.5 mg",
+    "power": "25 mg",
     "generic_names": [
       "Alogliptin Benzoate"
     ],
@@ -7836,7 +7836,7 @@
   },
   {
     "brand_name": "Aloglip",
-    "power": "25 mg",
+    "power": "12.5 mg",
     "generic_names": [
       "Alogliptin Benzoate"
     ],
@@ -7967,7 +7967,7 @@
   },
   {
     "brand_name": "Alphalok",
-    "power": "2 mg",
+    "power": "1 mg",
     "generic_names": [
       "Prazosin Hydrochloride"
     ],
@@ -7976,7 +7976,7 @@
   },
   {
     "brand_name": "Alphalok",
-    "power": "1 mg",
+    "power": "2 mg",
     "generic_names": [
       "Prazosin Hydrochloride"
     ],
@@ -8039,7 +8039,7 @@
   },
   {
     "brand_name": "Alphapress XR",
-    "power": "2.5 mg",
+    "power": "5 mg",
     "generic_names": [
       "Prazosin Hydrochloride"
     ],
@@ -8048,7 +8048,7 @@
   },
   {
     "brand_name": "Alphapress XR",
-    "power": "5 mg",
+    "power": "2.5 mg",
     "generic_names": [
       "Prazosin Hydrochloride"
     ],
@@ -8228,7 +8228,7 @@
   },
   {
     "brand_name": "Altovas",
-    "power": "10 mg",
+    "power": "20 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -8237,7 +8237,7 @@
   },
   {
     "brand_name": "Altovas",
-    "power": "20 mg",
+    "power": "10 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -8401,20 +8401,20 @@
     "power": "",
     "generic_names": [
       "Multivitamin",
-      "Multimineral [A-Z gold preparation]"
+      "Multimineral [A-Z syrup preparation]"
     ],
     "manufacturer": "Albion Laboratories Limited",
-    "dosage_form": "Tablet"
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Alvit Gold",
     "power": "",
     "generic_names": [
       "Multivitamin",
-      "Multimineral [A-Z syrup preparation]"
+      "Multimineral [A-Z gold preparation]"
     ],
     "manufacturer": "Albion Laboratories Limited",
-    "dosage_form": "Syrup"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Alvit-B Gold",
@@ -8636,7 +8636,7 @@
   },
   {
     "brand_name": "Amaryl",
-    "power": "3 mg",
+    "power": "1 mg",
     "generic_names": [
       "Glimepiride"
     ],
@@ -8654,7 +8654,7 @@
   },
   {
     "brand_name": "Amaryl",
-    "power": "1 mg",
+    "power": "3 mg",
     "generic_names": [
       "Glimepiride"
     ],
@@ -8803,7 +8803,7 @@
   },
   {
     "brand_name": "Ambfex",
-    "power": "180 mg",
+    "power": "120 mg",
     "generic_names": [
       "Fexofenadine Hydrochloride"
     ],
@@ -8812,7 +8812,7 @@
   },
   {
     "brand_name": "Ambfex",
-    "power": "120 mg",
+    "power": "180 mg",
     "generic_names": [
       "Fexofenadine Hydrochloride"
     ],
@@ -9208,21 +9208,21 @@
   },
   {
     "brand_name": "Ambryl",
-    "power": "6 mg/ml",
-    "generic_names": [
-      "Ambroxol Hydrochloride"
-    ],
-    "manufacturer": "Jenphar Bangladesh Ltd.",
-    "dosage_form": "Pediatric Drops"
-  },
-  {
-    "brand_name": "Ambryl",
     "power": "15 mg/5 ml",
     "generic_names": [
       "Ambroxol Hydrochloride"
     ],
     "manufacturer": "Jenphar Bangladesh Ltd.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Ambryl",
+    "power": "6 mg/ml",
+    "generic_names": [
+      "Ambroxol Hydrochloride"
+    ],
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "dosage_form": "Pediatric Drops"
   },
   {
     "brand_name": "Ambuterol",
@@ -9592,21 +9592,21 @@
   },
   {
     "brand_name": "Amifen",
-    "power": "500 mg",
-    "generic_names": [
-      "Mefenamic acid"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Amifen",
     "power": "50 mg/5 ml",
     "generic_names": [
       "Mefenamic acid"
     ],
     "manufacturer": "Opsonin Pharma Ltd.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Amifen",
+    "power": "500 mg",
+    "generic_names": [
+      "Mefenamic acid"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Amifex",
@@ -9664,7 +9664,7 @@
   },
   {
     "brand_name": "Amikast",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -9673,7 +9673,7 @@
   },
   {
     "brand_name": "Amikast",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -9721,7 +9721,7 @@
   },
   {
     "brand_name": "Amilin",
-    "power": "10 mg",
+    "power": "25 mg",
     "generic_names": [
       "Amitriptyline Hydrochloride"
     ],
@@ -9730,7 +9730,7 @@
   },
   {
     "brand_name": "Amilin",
-    "power": "25 mg",
+    "power": "10 mg",
     "generic_names": [
       "Amitriptyline Hydrochloride"
     ],
@@ -9759,7 +9759,7 @@
   },
   {
     "brand_name": "Amimax",
-    "power": "100 mg/2 ml",
+    "power": "500 mg/2 ml",
     "generic_names": [
       "Amikacin"
     ],
@@ -9768,7 +9768,7 @@
   },
   {
     "brand_name": "Amimax",
-    "power": "500 mg/2 ml",
+    "power": "100 mg/2 ml",
     "generic_names": [
       "Amikacin"
     ],
@@ -9836,7 +9836,7 @@
     "generic_names": [
       "Aminophylline"
     ],
-    "manufacturer": "Ambee Pharmaceuticals PLC.",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
   },
   {
@@ -9854,7 +9854,7 @@
     "generic_names": [
       "Aminophylline"
     ],
-    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "manufacturer": "Ambee Pharmaceuticals PLC.",
     "dosage_form": "Tablet"
   },
   {
@@ -9944,7 +9944,7 @@
   },
   {
     "brand_name": "Amiphin",
-    "power": "1 gm/vial",
+    "power": "2 gm/vial",
     "generic_names": [
       "Ceftriaxone Sodium"
     ],
@@ -9953,7 +9953,7 @@
   },
   {
     "brand_name": "Amiphin",
-    "power": "2 gm/vial",
+    "power": "1 gm/vial",
     "generic_names": [
       "Ceftriaxone Sodium"
     ],
@@ -9980,7 +9980,7 @@
   },
   {
     "brand_name": "Amipride",
-    "power": "200 mg",
+    "power": "100 mg",
     "generic_names": [
       "Amisulpride"
     ],
@@ -9989,7 +9989,7 @@
   },
   {
     "brand_name": "Amipride",
-    "power": "100 mg",
+    "power": "200 mg",
     "generic_names": [
       "Amisulpride"
     ],
@@ -10007,7 +10007,7 @@
   },
   {
     "brand_name": "Amiron",
-    "power": "30 mg",
+    "power": "7.5 mg",
     "generic_names": [
       "Mirtazapine"
     ],
@@ -10025,7 +10025,7 @@
   },
   {
     "brand_name": "Amiron",
-    "power": "7.5 mg",
+    "power": "30 mg",
     "generic_names": [
       "Mirtazapine"
     ],
@@ -10065,7 +10065,7 @@
   },
   {
     "brand_name": "Amit",
-    "power": "25 mg",
+    "power": "10 mg",
     "generic_names": [
       "Amitriptyline Hydrochloride"
     ],
@@ -10074,7 +10074,7 @@
   },
   {
     "brand_name": "Amit",
-    "power": "10 mg",
+    "power": "25 mg",
     "generic_names": [
       "Amitriptyline Hydrochloride"
     ],
@@ -10083,7 +10083,7 @@
   },
   {
     "brand_name": "Amitip",
-    "power": "10 mg",
+    "power": "25 mg",
     "generic_names": [
       "Amitriptyline Hydrochloride"
     ],
@@ -10092,7 +10092,7 @@
   },
   {
     "brand_name": "Amitip",
-    "power": "25 mg",
+    "power": "10 mg",
     "generic_names": [
       "Amitriptyline Hydrochloride"
     ],
@@ -10692,16 +10692,6 @@
   },
   {
     "brand_name": "Amotid CL",
-    "power": "500 mg+125 mg",
-    "generic_names": [
-      "Amoxicillin",
-      "Clavulanic Acid"
-    ],
-    "manufacturer": "Biopharma Limited",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Amotid CL",
     "power": "(125 mg+31.25 mg)/5 ml",
     "generic_names": [
       "Amoxicillin",
@@ -10709,6 +10699,16 @@
     ],
     "manufacturer": "Biopharma Limited",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Amotid CL",
+    "power": "500 mg+125 mg",
+    "generic_names": [
+      "Amoxicillin",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "Biopharma Limited",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Amotid-F",
@@ -10776,23 +10776,13 @@
   },
   {
     "brand_name": "Amovix",
-    "power": "500 mg+125 mg",
+    "power": "(1 gm+200 mg)/20 ml",
     "generic_names": [
       "Amoxicillin",
       "Clavulanic Acid"
     ],
     "manufacturer": "OSL Pharma Limited",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Amovix",
-    "power": "250 mg+125 mg",
-    "generic_names": [
-      "Amoxicillin",
-      "Clavulanic Acid"
-    ],
-    "manufacturer": "OSL Pharma Limited",
-    "dosage_form": "Tablet"
+    "dosage_form": "IV Injection"
   },
   {
     "brand_name": "Amovix",
@@ -10806,13 +10796,23 @@
   },
   {
     "brand_name": "Amovix",
-    "power": "(1 gm+200 mg)/20 ml",
+    "power": "250 mg+125 mg",
     "generic_names": [
       "Amoxicillin",
       "Clavulanic Acid"
     ],
     "manufacturer": "OSL Pharma Limited",
-    "dosage_form": "IV Injection"
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Amovix",
+    "power": "500 mg+125 mg",
+    "generic_names": [
+      "Amoxicillin",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "OSL Pharma Limited",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Amoxic",
@@ -10906,21 +10906,12 @@
   },
   {
     "brand_name": "Amoxon",
-    "power": "500 mg/vial",
+    "power": "250 mg",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Jayson Pharmaceutical Ltd.",
-    "dosage_form": "IM/IV Injection"
-  },
-  {
-    "brand_name": "Amoxon",
-    "power": "125 mg/5 ml",
-    "generic_names": [
-      "Amoxicillin Trihydrate"
-    ],
-    "manufacturer": "Jayson Pharmaceutical Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Amoxon",
@@ -10933,12 +10924,21 @@
   },
   {
     "brand_name": "Amoxon",
-    "power": "250 mg",
+    "power": "125 mg/5 ml",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Jayson Pharmaceutical Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Amoxon",
+    "power": "500 mg/vial",
+    "generic_names": [
+      "Amoxicillin Trihydrate"
+    ],
+    "manufacturer": "Jayson Pharmaceutical Ltd.",
+    "dosage_form": "IM/IV Injection"
   },
   {
     "brand_name": "Amoxycillin",
@@ -11218,7 +11218,7 @@
   },
   {
     "brand_name": "Amynil",
-    "power": "2 mg",
+    "power": "1 mg",
     "generic_names": [
       "Glimepiride"
     ],
@@ -11227,7 +11227,7 @@
   },
   {
     "brand_name": "Amynil",
-    "power": "1 mg",
+    "power": "2 mg",
     "generic_names": [
       "Glimepiride"
     ],
@@ -11300,12 +11300,12 @@
   },
   {
     "brand_name": "Anadol",
-    "power": "50 mg",
+    "power": "100 mg",
     "generic_names": [
       "Tramadol Hydrochloride"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Suppository"
   },
   {
     "brand_name": "Anadol",
@@ -11318,12 +11318,12 @@
   },
   {
     "brand_name": "Anadol",
-    "power": "100 mg",
+    "power": "50 mg",
     "generic_names": [
       "Tramadol Hydrochloride"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Suppository"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Anadol Plus",
@@ -11501,21 +11501,21 @@
   },
   {
     "brand_name": "Anamet",
-    "power": "400 mg",
-    "generic_names": [
-      "Metronidazole"
-    ],
-    "manufacturer": "Navana Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Anamet",
     "power": "200 mg/5 ml",
     "generic_names": [
       "Metronidazole"
     ],
     "manufacturer": "Navana Pharmaceuticals Ltd.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Anamet",
+    "power": "400 mg",
+    "generic_names": [
+      "Metronidazole"
+    ],
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Anapril",
@@ -11711,12 +11711,12 @@
   },
   {
     "brand_name": "Ancoc",
-    "power": "250 mg",
+    "power": "125 mg/5 ml",
     "generic_names": [
       "Flucloxacillin Sodium"
     ],
     "manufacturer": "Marker Pharma Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Ancoc",
@@ -11729,12 +11729,12 @@
   },
   {
     "brand_name": "Ancoc",
-    "power": "125 mg/5 ml",
+    "power": "250 mg",
     "generic_names": [
       "Flucloxacillin Sodium"
     ],
     "manufacturer": "Marker Pharma Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Ancopan",
@@ -11986,12 +11986,12 @@
   },
   {
     "brand_name": "Anfasil",
-    "power": "50 mg",
+    "power": "50 mg/5 ml",
     "generic_names": [
       "Fluconazole"
     ],
     "manufacturer": "Silva Pharmaceuticals PLC.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Anfasil",
@@ -12004,12 +12004,12 @@
   },
   {
     "brand_name": "Anfasil",
-    "power": "50 mg/5 ml",
+    "power": "50 mg",
     "generic_names": [
       "Fluconazole"
     ],
     "manufacturer": "Silva Pharmaceuticals PLC.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Anfenac",
@@ -12411,21 +12411,21 @@
   },
   {
     "brand_name": "Annova",
-    "power": "10% w/w",
-    "generic_names": [
-      "Naproxen Sodium"
-    ],
-    "manufacturer": "Beacon Pharmaceuticals PLC.",
-    "dosage_form": "Gel"
-  },
-  {
-    "brand_name": "Annova",
     "power": "125 mg/5 ml",
     "generic_names": [
       "Naproxen Sodium"
     ],
     "manufacturer": "Beacon Pharmaceuticals PLC.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Annova",
+    "power": "10% w/w",
+    "generic_names": [
+      "Naproxen Sodium"
+    ],
+    "manufacturer": "Beacon Pharmaceuticals PLC.",
+    "dosage_form": "Gel"
   },
   {
     "brand_name": "Annova Plus",
@@ -12458,12 +12458,12 @@
   },
   {
     "brand_name": "Anodyne",
-    "power": "50 mg",
+    "power": "0.1%",
     "generic_names": [
-      "Diclofenac Sodium"
+      "Diclofenac Sodium (Ophthalmic)"
     ],
     "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Ophthalmic Solution"
   },
   {
     "brand_name": "Anodyne",
@@ -12476,12 +12476,12 @@
   },
   {
     "brand_name": "Anodyne",
-    "power": "0.1%",
+    "power": "50 mg",
     "generic_names": [
-      "Diclofenac Sodium (Ophthalmic)"
+      "Diclofenac Sodium"
     ],
     "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "Ophthalmic Solution"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Anodyne Plus",
@@ -12631,7 +12631,7 @@
   },
   {
     "brand_name": "Anquil",
-    "power": "15 mg",
+    "power": "7.5 mg",
     "generic_names": [
       "Midazolam"
     ],
@@ -12640,7 +12640,7 @@
   },
   {
     "brand_name": "Anquil",
-    "power": "7.5 mg",
+    "power": "15 mg",
     "generic_names": [
       "Midazolam"
     ],
@@ -12714,6 +12714,33 @@
   },
   {
     "brand_name": "Anset",
+    "power": "4 mg",
+    "generic_names": [
+      "Ondansetron"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Anset",
+    "power": "8 mg",
+    "generic_names": [
+      "Ondansetron"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Anset",
+    "power": "4 mg/5 ml",
+    "generic_names": [
+      "Ondansetron"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Oral Solution"
+  },
+  {
+    "brand_name": "Anset",
     "power": "16 mg",
     "generic_names": [
       "Ondansetron"
@@ -12729,33 +12756,6 @@
     ],
     "manufacturer": "Opsonin Pharma Ltd.",
     "dosage_form": "IM/IV Injection"
-  },
-  {
-    "brand_name": "Anset",
-    "power": "4 mg/5 ml",
-    "generic_names": [
-      "Ondansetron"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Oral Solution"
-  },
-  {
-    "brand_name": "Anset",
-    "power": "8 mg",
-    "generic_names": [
-      "Ondansetron"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Anset",
-    "power": "4 mg",
-    "generic_names": [
-      "Ondansetron"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Ansulin",
@@ -12917,17 +12917,6 @@
   },
   {
     "brand_name": "Antanil Plus",
-    "power": "400 mg+400 mg+30 mg",
-    "generic_names": [
-      "Aluminium Hydroxide",
-      "Magnesium Hydroxide",
-      "Simethicone"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "Chewable Tablet"
-  },
-  {
-    "brand_name": "Antanil Plus",
     "power": "(200 mg+400 mg+30 mg)/5 ml",
     "generic_names": [
       "Aluminium Hydroxide",
@@ -12936,6 +12925,17 @@
     ],
     "manufacturer": "The IBN SINA Pharmaceutical PLC.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Antanil Plus",
+    "power": "400 mg+400 mg+30 mg",
+    "generic_names": [
+      "Aluminium Hydroxide",
+      "Magnesium Hydroxide",
+      "Simethicone"
+    ],
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "Chewable Tablet"
   },
   {
     "brand_name": "Antazol",
@@ -12985,7 +12985,7 @@
   },
   {
     "brand_name": "Antif",
-    "power": "250 mg",
+    "power": "500 mg",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
@@ -12994,7 +12994,7 @@
   },
   {
     "brand_name": "Antif",
-    "power": "500 mg",
+    "power": "250 mg",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
@@ -13030,7 +13030,7 @@
   },
   {
     "brand_name": "Antigall",
-    "power": "150 mg",
+    "power": "300 mg",
     "generic_names": [
       "Ursodeoxycholic Acid"
     ],
@@ -13039,7 +13039,7 @@
   },
   {
     "brand_name": "Antigall",
-    "power": "300 mg",
+    "power": "150 mg",
     "generic_names": [
       "Ursodeoxycholic Acid"
     ],
@@ -13095,7 +13095,7 @@
   },
   {
     "brand_name": "Antipark",
-    "power": "5 mg",
+    "power": "1 mg",
     "generic_names": [
       "Trihexyphenidyl Hydrochloride"
     ],
@@ -13113,7 +13113,7 @@
   },
   {
     "brand_name": "Antipark",
-    "power": "1 mg",
+    "power": "5 mg",
     "generic_names": [
       "Trihexyphenidyl Hydrochloride"
     ],
@@ -13197,7 +13197,7 @@
   },
   {
     "brand_name": "Antixa",
-    "power": "5 mg",
+    "power": "2.5 mg",
     "generic_names": [
       "Apixaban"
     ],
@@ -13206,7 +13206,7 @@
   },
   {
     "brand_name": "Antixa",
-    "power": "2.5 mg",
+    "power": "5 mg",
     "generic_names": [
       "Apixaban"
     ],
@@ -13445,7 +13445,7 @@
   },
   {
     "brand_name": "Anzitor",
-    "power": "10 mg",
+    "power": "40 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -13454,7 +13454,7 @@
   },
   {
     "brand_name": "Anzitor",
-    "power": "40 mg",
+    "power": "10 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -13566,7 +13566,7 @@
   },
   {
     "brand_name": "Aparkin",
-    "power": "50 mg+12.5 mg",
+    "power": "200 mg+50 mg",
     "generic_names": [
       "Levodopa",
       "Benserazide"
@@ -13586,7 +13586,7 @@
   },
   {
     "brand_name": "Aparkin",
-    "power": "200 mg+50 mg",
+    "power": "50 mg+12.5 mg",
     "generic_names": [
       "Levodopa",
       "Benserazide"
@@ -13709,7 +13709,7 @@
   },
   {
     "brand_name": "Apemilast",
-    "power": "30 mg",
+    "power": "10 mg",
     "generic_names": [
       "Apremilast"
     ],
@@ -13718,7 +13718,7 @@
   },
   {
     "brand_name": "Apemilast",
-    "power": "10 mg",
+    "power": "30 mg",
     "generic_names": [
       "Apremilast"
     ],
@@ -13754,15 +13754,6 @@
   },
   {
     "brand_name": "Apetryl",
-    "power": "400 mg",
-    "generic_names": [
-      "Metronidazole"
-    ],
-    "manufacturer": "APC Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Apetryl",
     "power": "200 mg/5 ml",
     "generic_names": [
       "Metronidazole"
@@ -13771,13 +13762,13 @@
     "dosage_form": "Oral Suspension"
   },
   {
-    "brand_name": "Apevit-B",
-    "power": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
+    "brand_name": "Apetryl",
+    "power": "400 mg",
     "generic_names": [
-      "Vitamin B complex"
+      "Metronidazole"
     ],
     "manufacturer": "APC Pharma Ltd.",
-    "dosage_form": "Syrup"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Apevit-B",
@@ -13787,6 +13778,15 @@
     ],
     "manufacturer": "APC Pharma Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Apevit-B",
+    "power": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
+    "generic_names": [
+      "Vitamin B complex"
+    ],
+    "manufacturer": "APC Pharma Ltd.",
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Apevit-M",
@@ -13818,7 +13818,7 @@
   },
   {
     "brand_name": "Apiban",
-    "power": "2.5 mg",
+    "power": "5 mg",
     "generic_names": [
       "Apixaban"
     ],
@@ -13827,7 +13827,7 @@
   },
   {
     "brand_name": "Apiban",
-    "power": "5 mg",
+    "power": "2.5 mg",
     "generic_names": [
       "Apixaban"
     ],
@@ -13890,21 +13890,12 @@
   },
   {
     "brand_name": "Apimox",
-    "power": "250 mg",
+    "power": "125 mg/1.25 ml",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Apollo Pharmaceutical Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Apimox",
-    "power": "500 mg",
-    "generic_names": [
-      "Amoxicillin Trihydrate"
-    ],
-    "manufacturer": "Apollo Pharmaceutical Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Pediatric Drops"
   },
   {
     "brand_name": "Apimox",
@@ -13917,12 +13908,21 @@
   },
   {
     "brand_name": "Apimox",
-    "power": "125 mg/1.25 ml",
+    "power": "500 mg",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Apollo Pharmaceutical Ltd.",
-    "dosage_form": "Pediatric Drops"
+    "dosage_form": "Capsule"
+  },
+  {
+    "brand_name": "Apimox",
+    "power": "250 mg",
+    "generic_names": [
+      "Amoxicillin Trihydrate"
+    ],
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Apirent",
@@ -13932,15 +13932,6 @@
     ],
     "manufacturer": "Opsonin Pharma Ltd.",
     "dosage_form": "Topical Solution"
-  },
-  {
-    "brand_name": "Apit",
-    "power": "40 mg/ml",
-    "generic_names": [
-      "Megestrol Acetate"
-    ],
-    "manufacturer": "Drug International Ltd.",
-    "dosage_form": "Oral Suspension"
   },
   {
     "brand_name": "Apit",
@@ -13959,6 +13950,15 @@
     ],
     "manufacturer": "Drug International Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Apit",
+    "power": "40 mg/ml",
+    "generic_names": [
+      "Megestrol Acetate"
+    ],
+    "manufacturer": "Drug International Ltd.",
+    "dosage_form": "Oral Suspension"
   },
   {
     "brand_name": "Apitac",
@@ -13980,7 +13980,7 @@
   },
   {
     "brand_name": "Apixa",
-    "power": "5 mg",
+    "power": "2.5 mg",
     "generic_names": [
       "Apixaban"
     ],
@@ -13989,7 +13989,7 @@
   },
   {
     "brand_name": "Apixa",
-    "power": "2.5 mg",
+    "power": "5 mg",
     "generic_names": [
       "Apixaban"
     ],
@@ -14137,21 +14137,21 @@
   },
   {
     "brand_name": "Apoxy",
-    "power": "500 mg",
-    "generic_names": [
-      "Amoxicillin Trihydrate"
-    ],
-    "manufacturer": "Apex Pharma Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Apoxy",
     "power": "125 mg/5 ml",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Apex Pharma Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Apoxy",
+    "power": "500 mg",
+    "generic_names": [
+      "Amoxicillin Trihydrate"
+    ],
+    "manufacturer": "Apex Pharma Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Apoxyclav",
@@ -14374,7 +14374,7 @@
   },
   {
     "brand_name": "Aptin M",
-    "power": "50 mg+500 mg",
+    "power": "50 mg+850 mg",
     "generic_names": [
       "Vildagliptin",
       "Metformin Hydrochloride"
@@ -14384,7 +14384,7 @@
   },
   {
     "brand_name": "Aptin M",
-    "power": "50 mg+850 mg",
+    "power": "50 mg+500 mg",
     "generic_names": [
       "Vildagliptin",
       "Metformin Hydrochloride"
@@ -14722,7 +14722,7 @@
   },
   {
     "brand_name": "Arbitel",
-    "power": "20 mg",
+    "power": "80 mg",
     "generic_names": [
       "Telmisartan"
     ],
@@ -14740,7 +14740,7 @@
   },
   {
     "brand_name": "Arbitel",
-    "power": "80 mg",
+    "power": "20 mg",
     "generic_names": [
       "Telmisartan"
     ],
@@ -14769,7 +14769,7 @@
   },
   {
     "brand_name": "Arbitel Plus",
-    "power": "40 mg+12.5 mg",
+    "power": "80 mg+12.5 mg",
     "generic_names": [
       "Telmisartan",
       "Hydrochlorothiazide"
@@ -14779,7 +14779,7 @@
   },
   {
     "brand_name": "Arbitel Plus",
-    "power": "80 mg+12.5 mg",
+    "power": "40 mg+12.5 mg",
     "generic_names": [
       "Telmisartan",
       "Hydrochlorothiazide"
@@ -15005,7 +15005,7 @@
   },
   {
     "brand_name": "Aride",
-    "power": "50 mg",
+    "power": "200 mg",
     "generic_names": [
       "Amisulpride"
     ],
@@ -15023,7 +15023,7 @@
   },
   {
     "brand_name": "Aride",
-    "power": "200 mg",
+    "power": "50 mg",
     "generic_names": [
       "Amisulpride"
     ],
@@ -15060,7 +15060,7 @@
   },
   {
     "brand_name": "Arilol",
-    "power": "6.25 mg",
+    "power": "12.5 mg",
     "generic_names": [
       "Carvedilol"
     ],
@@ -15078,7 +15078,7 @@
   },
   {
     "brand_name": "Arilol",
-    "power": "12.5 mg",
+    "power": "6.25 mg",
     "generic_names": [
       "Carvedilol"
     ],
@@ -15352,7 +15352,7 @@
       "Betamethasone Valerate"
     ],
     "manufacturer": "Aristopharma Ltd.",
-    "dosage_form": "Cream"
+    "dosage_form": "Ointment"
   },
   {
     "brand_name": "Aristobet",
@@ -15361,7 +15361,7 @@
       "Betamethasone Valerate"
     ],
     "manufacturer": "Aristopharma Ltd.",
-    "dosage_form": "Ointment"
+    "dosage_form": "Cream"
   },
   {
     "brand_name": "Aristobet-CL",
@@ -15500,12 +15500,12 @@
   },
   {
     "brand_name": "Aristomox",
-    "power": "250 mg",
+    "power": "125 mg/5 ml",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Aristopharma Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Aristomox",
@@ -15518,12 +15518,12 @@
   },
   {
     "brand_name": "Aristomox",
-    "power": "125 mg/5 ml",
+    "power": "250 mg",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Aristopharma Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Aristomox CV",
@@ -15577,21 +15577,21 @@
   },
   {
     "brand_name": "Aristophen",
-    "power": "1%",
-    "generic_names": [
-      "Chloramphenicol (Ophthalmic)"
-    ],
-    "manufacturer": "Aristopharma Ltd.",
-    "dosage_form": "Ophthalmic Ointment"
-  },
-  {
-    "brand_name": "Aristophen",
     "power": "0.5%",
     "generic_names": [
       "Chloramphenicol (Ophthalmic)"
     ],
     "manufacturer": "Aristopharma Ltd.",
     "dosage_form": "Ophthalmic Solution"
+  },
+  {
+    "brand_name": "Aristophen",
+    "power": "1%",
+    "generic_names": [
+      "Chloramphenicol (Ophthalmic)"
+    ],
+    "manufacturer": "Aristopharma Ltd.",
+    "dosage_form": "Ophthalmic Ointment"
   },
   {
     "brand_name": "Aristopin",
@@ -15811,7 +15811,7 @@
   },
   {
     "brand_name": "Arlin",
-    "power": "600 mg",
+    "power": "400 mg",
     "generic_names": [
       "Linezolid"
     ],
@@ -15829,7 +15829,7 @@
   },
   {
     "brand_name": "Arlin",
-    "power": "400 mg",
+    "power": "600 mg",
     "generic_names": [
       "Linezolid"
     ],
@@ -15874,7 +15874,7 @@
   },
   {
     "brand_name": "Arnigen",
-    "power": "24 mg+26 mg",
+    "power": "49 mg+51 mg",
     "generic_names": [
       "Sacubitril",
       "Valsartan"
@@ -15884,7 +15884,7 @@
   },
   {
     "brand_name": "Arnigen",
-    "power": "49 mg+51 mg",
+    "power": "24 mg+26 mg",
     "generic_names": [
       "Sacubitril",
       "Valsartan"
@@ -16057,15 +16057,6 @@
   },
   {
     "brand_name": "Arofil SR",
-    "power": "400 mg",
-    "generic_names": [
-      "Theophylline"
-    ],
-    "manufacturer": "Incepta Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet (Sustained Release)"
-  },
-  {
-    "brand_name": "Arofil SR",
     "power": "300 mg",
     "generic_names": [
       "Theophylline"
@@ -16074,8 +16065,17 @@
     "dosage_form": "Tablet (Sustained Release)"
   },
   {
+    "brand_name": "Arofil SR",
+    "power": "400 mg",
+    "generic_names": [
+      "Theophylline"
+    ],
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet (Sustained Release)"
+  },
+  {
     "brand_name": "Aroflo",
-    "power": "(25 mcg+250 mcg)/puff",
+    "power": "(25 mcg+125 mcg)/puff",
     "generic_names": [
       "Salmeterol",
       "Fluticasone Propionate"
@@ -16085,7 +16085,7 @@
   },
   {
     "brand_name": "Aroflo",
-    "power": "(25 mcg+125 mcg)/puff",
+    "power": "(25 mcg+250 mcg)/puff",
     "generic_names": [
       "Salmeterol",
       "Fluticasone Propionate"
@@ -16143,6 +16143,24 @@
   },
   {
     "brand_name": "Arokast",
+    "power": "4 mg",
+    "generic_names": [
+      "Montelukast Sodium"
+    ],
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "dosage_form": "Chewable Tablet"
+  },
+  {
+    "brand_name": "Arokast",
+    "power": "5 mg",
+    "generic_names": [
+      "Montelukast Sodium"
+    ],
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "dosage_form": "Chewable Tablet"
+  },
+  {
+    "brand_name": "Arokast",
     "power": "10 mg",
     "generic_names": [
       "Montelukast Sodium"
@@ -16151,26 +16169,8 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Arokast",
-    "power": "5 mg",
-    "generic_names": [
-      "Montelukast Sodium"
-    ],
-    "manufacturer": "Navana Pharmaceuticals Ltd.",
-    "dosage_form": "Chewable Tablet"
-  },
-  {
-    "brand_name": "Arokast",
-    "power": "4 mg",
-    "generic_names": [
-      "Montelukast Sodium"
-    ],
-    "manufacturer": "Navana Pharmaceuticals Ltd.",
-    "dosage_form": "Chewable Tablet"
-  },
-  {
     "brand_name": "Arokast FT",
-    "power": "4 mg",
+    "power": "5 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -16179,7 +16179,7 @@
   },
   {
     "brand_name": "Arokast FT",
-    "power": "5 mg",
+    "power": "4 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -16197,6 +16197,15 @@
   },
   {
     "brand_name": "Arolak",
+    "power": "10 mg",
+    "generic_names": [
+      "Ketorolac Tromethamine"
+    ],
+    "manufacturer": "Ambee Pharmaceuticals PLC.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Arolak",
     "power": "30 mg/ml",
     "generic_names": [
       "Ketorolac Tromethamine"
@@ -16205,12 +16214,12 @@
     "dosage_form": "IM/IV Injection"
   },
   {
-    "brand_name": "Arolak",
-    "power": "10 mg",
+    "brand_name": "Arolax",
+    "power": "1 mg",
     "generic_names": [
-      "Ketorolac Tromethamine"
+      "Levosalbutamol (Oral)"
     ],
-    "manufacturer": "Ambee Pharmaceuticals PLC.",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
   },
   {
@@ -16221,15 +16230,6 @@
     ],
     "manufacturer": "Navana Pharmaceuticals Ltd.",
     "dosage_form": "Syrup"
-  },
-  {
-    "brand_name": "Arolax",
-    "power": "1 mg",
-    "generic_names": [
-      "Levosalbutamol (Oral)"
-    ],
-    "manufacturer": "Navana Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Arolax",
@@ -16323,16 +16323,6 @@
   },
   {
     "brand_name": "Arotide",
-    "power": "(25 mcg+250 mcg)/puff",
-    "generic_names": [
-      "Salmeterol",
-      "Fluticasone Propionate"
-    ],
-    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
-    "dosage_form": "Metered-Dose Inhaler (MDI)"
-  },
-  {
-    "brand_name": "Arotide",
     "power": "(25 mcg+125 mcg)/puff",
     "generic_names": [
       "Salmeterol",
@@ -16343,7 +16333,17 @@
   },
   {
     "brand_name": "Arotide",
-    "power": "50 mcg+250 mcg",
+    "power": "(25 mcg+250 mcg)/puff",
+    "generic_names": [
+      "Salmeterol",
+      "Fluticasone Propionate"
+    ],
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "dosage_form": "Metered-Dose Inhaler (MDI)"
+  },
+  {
+    "brand_name": "Arotide",
+    "power": "50 mcg+100 mcg",
     "generic_names": [
       "Salmeterol",
       "Fluticasone Propionate"
@@ -16363,7 +16363,7 @@
   },
   {
     "brand_name": "Arotide",
-    "power": "50 mcg+100 mcg",
+    "power": "50 mcg+250 mcg",
     "generic_names": [
       "Salmeterol",
       "Fluticasone Propionate"
@@ -16428,21 +16428,21 @@
   },
   {
     "brand_name": "Arovent",
-    "power": "10 mg",
-    "generic_names": [
-      "Montelukast Sodium"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Arovent",
     "power": "5 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
     "manufacturer": "Orion Pharma Ltd.",
     "dosage_form": "Chewable Tablet"
+  },
+  {
+    "brand_name": "Arovent",
+    "power": "10 mg",
+    "generic_names": [
+      "Montelukast Sodium"
+    ],
+    "manufacturer": "Orion Pharma Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Arovent ODT",
@@ -16465,7 +16465,7 @@
   },
   {
     "brand_name": "Aroxia",
-    "power": "60 mg",
+    "power": "120 mg",
     "generic_names": [
       "Etoricoxib"
     ],
@@ -16483,21 +16483,12 @@
   },
   {
     "brand_name": "Aroxia",
-    "power": "120 mg",
+    "power": "60 mg",
     "generic_names": [
       "Etoricoxib"
     ],
     "manufacturer": "Ad-din Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Aroxol",
-    "power": "6 mg/ml",
-    "generic_names": [
-      "Ambroxol Hydrochloride"
-    ],
-    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
-    "dosage_form": "Pediatric Drops"
   },
   {
     "brand_name": "Aroxol",
@@ -16507,6 +16498,15 @@
     ],
     "manufacturer": "Healthcare Pharmaceuticals Ltd.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Aroxol",
+    "power": "6 mg/ml",
+    "generic_names": [
+      "Ambroxol Hydrochloride"
+    ],
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "dosage_form": "Pediatric Drops"
   },
   {
     "brand_name": "Arpolax",
@@ -16845,7 +16845,7 @@
   },
   {
     "brand_name": "Artorix",
-    "power": "60 mg",
+    "power": "90 mg",
     "generic_names": [
       "Etoricoxib"
     ],
@@ -16854,7 +16854,7 @@
   },
   {
     "brand_name": "Artorix",
-    "power": "90 mg",
+    "power": "60 mg",
     "generic_names": [
       "Etoricoxib"
     ],
@@ -16946,7 +16946,7 @@
   },
   {
     "brand_name": "Ascon-F",
-    "power": "(100 mcg+6 mcg)/puff",
+    "power": "(200 mcg+6 mcg)/puff",
     "generic_names": [
       "Beclomethasone Dipropionate",
       "Formoterol Fumarate"
@@ -16956,7 +16956,7 @@
   },
   {
     "brand_name": "Ascon-F",
-    "power": "(200 mcg+6 mcg)/puff",
+    "power": "(100 mcg+6 mcg)/puff",
     "generic_names": [
       "Beclomethasone Dipropionate",
       "Formoterol Fumarate"
@@ -16975,12 +16975,12 @@
   },
   {
     "brand_name": "Ascoson",
-    "power": "500 mg/5 ml",
+    "power": "250 mg",
     "generic_names": [
       "Vitamin C [Ascorbic acid]"
     ],
     "manufacturer": "Jayson Pharmaceutical Ltd.",
-    "dosage_form": "Injection"
+    "dosage_form": "Chewable Tablet"
   },
   {
     "brand_name": "Ascoson",
@@ -16993,12 +16993,12 @@
   },
   {
     "brand_name": "Ascoson",
-    "power": "250 mg",
+    "power": "500 mg/5 ml",
     "generic_names": [
       "Vitamin C [Ascorbic acid]"
     ],
     "manufacturer": "Jayson Pharmaceutical Ltd.",
-    "dosage_form": "Chewable Tablet"
+    "dosage_form": "Injection"
   },
   {
     "brand_name": "Ascova",
@@ -17038,7 +17038,7 @@
   },
   {
     "brand_name": "Asector",
-    "power": "20 mg",
+    "power": "40 mg",
     "generic_names": [
       "Esomeprazole"
     ],
@@ -17047,7 +17047,7 @@
   },
   {
     "brand_name": "Asector",
-    "power": "40 mg",
+    "power": "20 mg",
     "generic_names": [
       "Esomeprazole"
     ],
@@ -17506,21 +17506,21 @@
   },
   {
     "brand_name": "Asmafen",
-    "power": "1 mg/5 ml",
-    "generic_names": [
-      "Ketotifen Fumarate (Oral)"
-    ],
-    "manufacturer": "Globe Pharmaceuticals Ltd.",
-    "dosage_form": "Syrup"
-  },
-  {
-    "brand_name": "Asmafen",
     "power": "1 mg",
     "generic_names": [
       "Ketotifen Fumarate (Oral)"
     ],
     "manufacturer": "Globe Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Asmafen",
+    "power": "1 mg/5 ml",
+    "generic_names": [
+      "Ketotifen Fumarate (Oral)"
+    ],
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Asmain",
@@ -17579,15 +17579,6 @@
   },
   {
     "brand_name": "Asmaphen",
-    "power": "30 mg",
-    "generic_names": [
-      "Ephedrine Hydrochloride"
-    ],
-    "manufacturer": "Seema Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Asmaphen",
     "power": "15 mg/5 ml",
     "generic_names": [
       "Ephedrine Hydrochloride"
@@ -17596,12 +17587,12 @@
     "dosage_form": "Syrup"
   },
   {
-    "brand_name": "Asmatab",
-    "power": "10 mg",
+    "brand_name": "Asmaphen",
+    "power": "30 mg",
     "generic_names": [
-      "Montelukast Sodium"
+      "Ephedrine Hydrochloride"
     ],
-    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
   },
   {
@@ -17612,6 +17603,15 @@
     ],
     "manufacturer": "Veritas Pharmaceuticals Ltd.",
     "dosage_form": "Chewable Tablet"
+  },
+  {
+    "brand_name": "Asmatab",
+    "power": "10 mg",
+    "generic_names": [
+      "Montelukast Sodium"
+    ],
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Asmatol",
@@ -17660,7 +17660,7 @@
   },
   {
     "brand_name": "Asmont",
-    "power": "10 mg",
+    "power": "4 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -17678,7 +17678,7 @@
   },
   {
     "brand_name": "Asmont",
-    "power": "4 mg",
+    "power": "10 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -17723,21 +17723,21 @@
   },
   {
     "brand_name": "Aspasom",
-    "power": "50 mg",
-    "generic_names": [
-      "Tiemonium Methylsulfate"
-    ],
-    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Aspasom",
     "power": "10 mg/5 ml",
     "generic_names": [
       "Tiemonium Methylsulfate"
     ],
     "manufacturer": "Kemiko Pharmaceuticals Ltd.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Aspasom",
+    "power": "50 mg",
+    "generic_names": [
+      "Tiemonium Methylsulfate"
+    ],
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Aspasom",
@@ -17905,7 +17905,7 @@
   },
   {
     "brand_name": "Aster",
-    "power": "10 mg",
+    "power": "20 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -17914,7 +17914,7 @@
   },
   {
     "brand_name": "Aster",
-    "power": "20 mg",
+    "power": "10 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -18201,15 +18201,6 @@
   },
   {
     "brand_name": "Atebit",
-    "power": "100 mg",
-    "generic_names": [
-      "Atenolol"
-    ],
-    "manufacturer": "Asiatic Laboratories Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Atebit",
     "power": "50 mg",
     "generic_names": [
       "Atenolol"
@@ -18218,8 +18209,17 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Atebit",
+    "power": "100 mg",
+    "generic_names": [
+      "Atenolol"
+    ],
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Atechlor",
-    "power": "100 mg+25 mg",
+    "power": "50 mg+25 mg",
     "generic_names": [
       "Atenolol",
       "Chlorthalidone"
@@ -18229,7 +18229,7 @@
   },
   {
     "brand_name": "Atechlor",
-    "power": "50 mg+25 mg",
+    "power": "100 mg+25 mg",
     "generic_names": [
       "Atenolol",
       "Chlorthalidone"
@@ -18276,7 +18276,7 @@
   },
   {
     "brand_name": "Atezen",
-    "power": "100 mg",
+    "power": "50 mg",
     "generic_names": [
       "Atenolol"
     ],
@@ -18285,7 +18285,7 @@
   },
   {
     "brand_name": "Atezen",
-    "power": "50 mg",
+    "power": "100 mg",
     "generic_names": [
       "Atenolol"
     ],
@@ -18931,7 +18931,7 @@
   },
   {
     "brand_name": "ATV",
-    "power": "10 mg",
+    "power": "40 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -18949,7 +18949,7 @@
   },
   {
     "brand_name": "ATV",
-    "power": "40 mg",
+    "power": "10 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -19248,7 +19248,7 @@
   },
   {
     "brand_name": "Avanza",
-    "power": "4 mg",
+    "power": "2 mg",
     "generic_names": [
       "Astaxanthin"
     ],
@@ -19257,7 +19257,7 @@
   },
   {
     "brand_name": "Avanza",
-    "power": "2 mg",
+    "power": "4 mg",
     "generic_names": [
       "Astaxanthin"
     ],
@@ -19386,7 +19386,7 @@
   },
   {
     "brand_name": "Avastrol",
-    "power": "20 mg",
+    "power": "10 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -19395,7 +19395,7 @@
   },
   {
     "brand_name": "Avastrol",
-    "power": "10 mg",
+    "power": "20 mg",
     "generic_names": [
       "Atorvastatin Calcium"
     ],
@@ -19477,7 +19477,7 @@
   },
   {
     "brand_name": "Avemec",
-    "power": "6 mg",
+    "power": "12 mg",
     "generic_names": [
       "Ivermectin (Tablet)"
     ],
@@ -19486,7 +19486,7 @@
   },
   {
     "brand_name": "Avemec",
-    "power": "12 mg",
+    "power": "6 mg",
     "generic_names": [
       "Ivermectin (Tablet)"
     ],
@@ -19710,37 +19710,7 @@
   },
   {
     "brand_name": "Avloclav",
-    "power": "(1 gm+200 mg)/20 ml",
-    "generic_names": [
-      "Amoxicillin",
-      "Clavulanic Acid"
-    ],
-    "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "IV Injection"
-  },
-  {
-    "brand_name": "Avloclav",
-    "power": "(500 mg+100 mg)/10 ml",
-    "generic_names": [
-      "Amoxicillin",
-      "Clavulanic Acid"
-    ],
-    "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "IV Injection"
-  },
-  {
-    "brand_name": "Avloclav",
-    "power": "(125 mg+31.25 mg)/5 ml",
-    "generic_names": [
-      "Amoxicillin",
-      "Clavulanic Acid"
-    ],
-    "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Avloclav",
-    "power": "875 mg+125 mg",
+    "power": "250 mg+125 mg",
     "generic_names": [
       "Amoxicillin",
       "Clavulanic Acid"
@@ -19760,13 +19730,43 @@
   },
   {
     "brand_name": "Avloclav",
-    "power": "250 mg+125 mg",
+    "power": "875 mg+125 mg",
     "generic_names": [
       "Amoxicillin",
       "Clavulanic Acid"
     ],
     "manufacturer": "Advanced Chemical Industries PLC.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Avloclav",
+    "power": "(125 mg+31.25 mg)/5 ml",
+    "generic_names": [
+      "Amoxicillin",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "Advanced Chemical Industries PLC.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Avloclav",
+    "power": "(500 mg+100 mg)/10 ml",
+    "generic_names": [
+      "Amoxicillin",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "Advanced Chemical Industries PLC.",
+    "dosage_form": "IV Injection"
+  },
+  {
+    "brand_name": "Avloclav",
+    "power": "(1 gm+200 mg)/20 ml",
+    "generic_names": [
+      "Amoxicillin",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "Advanced Chemical Industries PLC.",
+    "dosage_form": "IV Injection"
   },
   {
     "brand_name": "Avloclav BID",
@@ -19790,15 +19790,6 @@
   },
   {
     "brand_name": "Avlomox",
-    "power": "125 mg/1.25 ml",
-    "generic_names": [
-      "Amoxicillin Trihydrate"
-    ],
-    "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "Pediatric Drops"
-  },
-  {
-    "brand_name": "Avlomox",
     "power": "500 mg",
     "generic_names": [
       "Amoxicillin Trihydrate"
@@ -19808,12 +19799,21 @@
   },
   {
     "brand_name": "Avlomox",
-    "power": "125 mg/5 ml",
+    "power": "125 mg/1.25 ml",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Pediatric Drops"
+  },
+  {
+    "brand_name": "Avlomox",
+    "power": "250 mg",
+    "generic_names": [
+      "Amoxicillin Trihydrate"
+    ],
+    "manufacturer": "Advanced Chemical Industries PLC.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Avlomox",
@@ -19826,12 +19826,12 @@
   },
   {
     "brand_name": "Avlomox",
-    "power": "250 mg",
+    "power": "125 mg/5 ml",
     "generic_names": [
       "Amoxicillin Trihydrate"
     ],
     "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Avlomox DS",
@@ -20198,12 +20198,12 @@
   },
   {
     "brand_name": "Axefur",
-    "power": "250 mg",
+    "power": "125 mg/5 ml",
     "generic_names": [
       "Cefuroxime Axetil"
     ],
     "manufacturer": "Amulet Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Axefur",
@@ -20216,12 +20216,12 @@
   },
   {
     "brand_name": "Axefur",
-    "power": "125 mg/5 ml",
+    "power": "250 mg",
     "generic_names": [
       "Cefuroxime Axetil"
     ],
     "manufacturer": "Amulet Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Axepime",
@@ -20234,42 +20234,6 @@
   },
   {
     "brand_name": "Axet",
-    "power": "125 mg",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axet",
-    "power": "250 mg",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axet",
-    "power": "500 mg",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axet",
-    "power": "125 mg/5 ml",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Axet",
     "power": "750 mg/vial",
     "generic_names": [
       "Cefuroxime Axetil"
@@ -20278,6 +20242,69 @@
     "dosage_form": "IM/IV Injection"
   },
   {
+    "brand_name": "Axet",
+    "power": "125 mg/5 ml",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Orion Pharma Ltd.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Axet",
+    "power": "500 mg",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Orion Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Axet",
+    "power": "250 mg",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Orion Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Axet",
+    "power": "125 mg",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Orion Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Axetil",
+    "power": "125 mg/5 ml",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Alco Pharma Ltd.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Axetil",
+    "power": "500 mg",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Alco Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Axetil",
+    "power": "250 mg",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Alco Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Axetil",
     "power": "125 mg",
     "generic_names": [
@@ -20287,31 +20314,13 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Axetil",
-    "power": "250 mg",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Alco Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axetil",
+    "brand_name": "Axibid",
     "power": "500 mg",
     "generic_names": [
       "Cefuroxime Axetil"
     ],
-    "manufacturer": "Alco Pharma Ltd.",
+    "manufacturer": "Nuvista Pharma PLC.",
     "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axetil",
-    "power": "125 mg/5 ml",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Alco Pharma Ltd.",
-    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Axibid",
@@ -20323,12 +20332,21 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Axibid",
+    "brand_name": "Axicef",
+    "power": "250 mg",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Axicef",
     "power": "500 mg",
     "generic_names": [
       "Cefuroxime Axetil"
     ],
-    "manufacturer": "Nuvista Pharma PLC.",
+    "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
   },
   {
@@ -20339,24 +20357,6 @@
     ],
     "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
     "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Axicef",
-    "power": "500 mg",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axicef",
-    "power": "250 mg",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Axicef Plus",
@@ -20417,7 +20417,25 @@
   },
   {
     "brand_name": "Axim",
-    "power": "125 mg",
+    "power": "750 mg/vial",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Aristopharma Ltd.",
+    "dosage_form": "IM/IV Injection"
+  },
+  {
+    "brand_name": "Axim",
+    "power": "125 mg/5 ml",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Aristopharma Ltd.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Axim",
+    "power": "500 mg",
     "generic_names": [
       "Cefuroxime Axetil"
     ],
@@ -20435,30 +20453,12 @@
   },
   {
     "brand_name": "Axim",
-    "power": "500 mg",
+    "power": "125 mg",
     "generic_names": [
       "Cefuroxime Axetil"
     ],
     "manufacturer": "Aristopharma Ltd.",
     "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axim",
-    "power": "125 mg/5 ml",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Aristopharma Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Axim",
-    "power": "750 mg/vial",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Aristopharma Ltd.",
-    "dosage_form": "IM/IV Injection"
   },
   {
     "brand_name": "Axim CV",
@@ -20492,15 +20492,6 @@
   },
   {
     "brand_name": "Aximin",
-    "power": "200 mg",
-    "generic_names": [
-      "Rifaximin"
-    ],
-    "manufacturer": "ACME Laboratories Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Aximin",
     "power": "550 mg",
     "generic_names": [
       "Rifaximin"
@@ -20509,8 +20500,17 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Aximin",
+    "power": "200 mg",
+    "generic_names": [
+      "Rifaximin"
+    ],
+    "manufacturer": "ACME Laboratories Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Axinat-F",
-    "power": "(25 mcg+250 mcg)/puff",
+    "power": "(25 mcg+125 mcg)/puff",
     "generic_names": [
       "Salmeterol",
       "Fluticasone Propionate"
@@ -20520,7 +20520,7 @@
   },
   {
     "brand_name": "Axinat-F",
-    "power": "(25 mcg+125 mcg)/puff",
+    "power": "(25 mcg+250 mcg)/puff",
     "generic_names": [
       "Salmeterol",
       "Fluticasone Propionate"
@@ -20630,15 +20630,6 @@
   },
   {
     "brand_name": "Axofyl",
-    "power": "400 mg",
-    "generic_names": [
-      "Doxophylline"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Axofyl",
     "power": "200 mg",
     "generic_names": [
       "Doxophylline"
@@ -20647,6 +20638,24 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Axofyl",
+    "power": "400 mg",
+    "generic_names": [
+      "Doxophylline"
+    ],
+    "manufacturer": "Orion Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Axon",
+    "power": "250 mg/vial",
+    "generic_names": [
+      "Ceftriaxone Sodium"
+    ],
+    "manufacturer": "Aristopharma Ltd.",
+    "dosage_form": "IM Injection"
+  },
+  {
     "brand_name": "Axon",
     "power": "2 gm/vial",
     "generic_names": [
@@ -20701,13 +20710,49 @@
     "dosage_form": "IM Injection"
   },
   {
-    "brand_name": "Axon",
+    "brand_name": "Axosin",
     "power": "250 mg/vial",
     "generic_names": [
       "Ceftriaxone Sodium"
     ],
-    "manufacturer": "Aristopharma Ltd.",
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
     "dosage_form": "IM Injection"
+  },
+  {
+    "brand_name": "Axosin",
+    "power": "500 mg/vial",
+    "generic_names": [
+      "Ceftriaxone Sodium"
+    ],
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "IM Injection"
+  },
+  {
+    "brand_name": "Axosin",
+    "power": "1 gm/vial",
+    "generic_names": [
+      "Ceftriaxone Sodium"
+    ],
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "IM Injection"
+  },
+  {
+    "brand_name": "Axosin",
+    "power": "500 mg/vial",
+    "generic_names": [
+      "Ceftriaxone Sodium"
+    ],
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "IV Injection"
+  },
+  {
+    "brand_name": "Axosin",
+    "power": "1 gm/vial",
+    "generic_names": [
+      "Ceftriaxone Sodium"
+    ],
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "IV Injection"
   },
   {
     "brand_name": "Axosin",
@@ -20717,51 +20762,6 @@
     ],
     "manufacturer": "The IBN SINA Pharmaceutical PLC.",
     "dosage_form": "IV Injection"
-  },
-  {
-    "brand_name": "Axosin",
-    "power": "1 gm/vial",
-    "generic_names": [
-      "Ceftriaxone Sodium"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "IV Injection"
-  },
-  {
-    "brand_name": "Axosin",
-    "power": "500 mg/vial",
-    "generic_names": [
-      "Ceftriaxone Sodium"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "IV Injection"
-  },
-  {
-    "brand_name": "Axosin",
-    "power": "1 gm/vial",
-    "generic_names": [
-      "Ceftriaxone Sodium"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "IM Injection"
-  },
-  {
-    "brand_name": "Axosin",
-    "power": "500 mg/vial",
-    "generic_names": [
-      "Ceftriaxone Sodium"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "IM Injection"
-  },
-  {
-    "brand_name": "Axosin",
-    "power": "250 mg/vial",
-    "generic_names": [
-      "Ceftriaxone Sodium"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "IM Injection"
   },
   {
     "brand_name": "Axovit",
@@ -20860,24 +20860,6 @@
   },
   {
     "brand_name": "Azalid",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azalid",
-    "power": "500 mg",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Orion Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Azalid",
     "power": "250 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
@@ -20886,12 +20868,21 @@
     "dosage_form": "Capsule"
   },
   {
-    "brand_name": "Azaltic",
+    "brand_name": "Azalid",
+    "power": "500 mg",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Orion Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azalid",
     "power": "200 mg/5 ml",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
-    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "manufacturer": "Orion Pharma Ltd.",
     "dosage_form": "Powder for Suspension"
   },
   {
@@ -20902,6 +20893,15 @@
     ],
     "manufacturer": "NIPRO JMI Pharma Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azaltic",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Azapin",
@@ -20923,15 +20923,6 @@
   },
   {
     "brand_name": "Azasite",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Sharif Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azasite",
     "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
@@ -20940,8 +20931,17 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Azasite",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
     "brand_name": "Azbec",
-    "power": "250 mcg/puff",
+    "power": "100 mcg/puff",
     "generic_names": [
       "Beclomethasone Dipropionate (Inhaler)"
     ],
@@ -20950,7 +20950,7 @@
   },
   {
     "brand_name": "Azbec",
-    "power": "100 mcg/puff",
+    "power": "250 mcg/puff",
     "generic_names": [
       "Beclomethasone Dipropionate (Inhaler)"
     ],
@@ -20981,21 +20981,21 @@
   },
   {
     "brand_name": "Azee",
-    "power": "500 mg",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Guardian Healthcare Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Azee",
     "power": "200 mg/5 ml",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Guardian Healthcare Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Azee",
+    "power": "500 mg",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Guardian Healthcare Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Azeflu",
@@ -21064,21 +21064,21 @@
   },
   {
     "brand_name": "Azexia",
-    "power": "200 mg/5 ml",
+    "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Pharmasia Limited",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Azexia",
-    "power": "500 mg",
+    "power": "200 mg/5 ml",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Pharmasia Limited",
-    "dosage_form": "Tablet"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Azi Mx",
@@ -21133,6 +21133,15 @@
     ],
     "manufacturer": "Goodman Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azicin",
+    "power": "1%",
+    "generic_names": [
+      "Azithromycin Dihydrate (Ophthalmic)"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Ophthalmic Solution"
   },
   {
     "brand_name": "Azicin",
@@ -21180,15 +21189,6 @@
     "dosage_form": "Capsule"
   },
   {
-    "brand_name": "Azicin",
-    "power": "1%",
-    "generic_names": [
-      "Azithromycin Dihydrate (Ophthalmic)"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Ophthalmic Solution"
-  },
-  {
     "brand_name": "Aziday",
     "power": "200 mg/5 ml",
     "generic_names": [
@@ -21208,29 +21208,20 @@
   },
   {
     "brand_name": "Aziget",
-    "power": "500 mg",
+    "power": "200 mg/5 ml",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Get Well Limited",
-    "dosage_form": "Tablet"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Aziget",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Get Well Limited",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azikil",
     "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
-    "manufacturer": "One Pharma Ltd.",
+    "manufacturer": "Get Well Limited",
     "dosage_form": "Tablet"
   },
   {
@@ -21241,6 +21232,15 @@
     ],
     "manufacturer": "One Pharma Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Azikil",
+    "power": "500 mg",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "One Pharma Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Azilab",
@@ -21398,21 +21398,21 @@
   },
   {
     "brand_name": "Azinaaf",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Naafco Pharma PLC.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azinaaf",
     "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Naafco Pharma PLC.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azinaaf",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Naafco Pharma PLC.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Azinil",
@@ -21516,21 +21516,21 @@
   },
   {
     "brand_name": "Azitac",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "United Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azitac",
     "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "United Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azitac",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Azitel",
@@ -21570,21 +21570,21 @@
   },
   {
     "brand_name": "Azithral",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Globex Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azithral",
     "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Globex Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azithral",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Azithro",
@@ -21642,21 +21642,21 @@
   },
   {
     "brand_name": "Azithrogen",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Biogen Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azithrogen",
     "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Biogen Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azithrogen",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Azithromax",
@@ -21905,21 +21905,21 @@
   },
   {
     "brand_name": "Azole",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Albendazole"
-    ],
-    "manufacturer": "Biopharma Limited",
-    "dosage_form": "Oral Suspension"
-  },
-  {
-    "brand_name": "Azole",
     "power": "400 mg",
     "generic_names": [
       "Albendazole"
     ],
     "manufacturer": "Biopharma Limited",
     "dosage_form": "Chewable Tablet"
+  },
+  {
+    "brand_name": "Azole",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Albendazole"
+    ],
+    "manufacturer": "Biopharma Limited",
+    "dosage_form": "Oral Suspension"
   },
   {
     "brand_name": "Azolin",
@@ -22090,21 +22090,21 @@
   },
   {
     "brand_name": "Azro",
-    "power": "200 mg/5 ml",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Nipa Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Azro",
     "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Nipa Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Azro",
+    "power": "200 mg/5 ml",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "AztaCap",
@@ -22204,12 +22204,12 @@
   },
   {
     "brand_name": "Azyth",
-    "power": "200 mg/5 ml",
+    "power": "250 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Nevian Lifescience PLC.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Azyth",
@@ -22222,12 +22222,12 @@
   },
   {
     "brand_name": "Azyth",
-    "power": "250 mg",
+    "power": "200 mg/5 ml",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Nevian Lifescience PLC.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "B Easy",
@@ -22258,12 +22258,12 @@
   },
   {
     "brand_name": "B-50 Forte",
-    "power": "5 mg+2 mg+2 mg+20 mg",
+    "power": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
     "generic_names": [
       "Vitamin B complex"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "B-50 Forte",
@@ -22276,12 +22276,12 @@
   },
   {
     "brand_name": "B-50 Forte",
-    "power": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
+    "power": "5 mg+2 mg+2 mg+20 mg",
     "generic_names": [
       "Vitamin B complex"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Syrup"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "B-9",
@@ -22368,21 +22368,21 @@
   },
   {
     "brand_name": "B-Plex",
-    "power": "5 mg+2 mg+2 mg+20 mg",
-    "generic_names": [
-      "Vitamin B complex"
-    ],
-    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "B-Plex",
     "power": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
     "generic_names": [
       "Vitamin B complex"
     ],
     "manufacturer": "Ad-din Pharmaceuticals Ltd.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "B-Plex",
+    "power": "5 mg+2 mg+2 mg+20 mg",
+    "generic_names": [
+      "Vitamin B complex"
+    ],
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "B-Plus",
@@ -22566,7 +22566,7 @@
   },
   {
     "brand_name": "Backtone",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22575,7 +22575,7 @@
   },
   {
     "brand_name": "Backtone",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22602,7 +22602,7 @@
   },
   {
     "brand_name": "Baclobac",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22611,7 +22611,7 @@
   },
   {
     "brand_name": "Baclobac",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22683,7 +22683,7 @@
   },
   {
     "brand_name": "Baclon",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22692,7 +22692,7 @@
   },
   {
     "brand_name": "Baclon",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22710,7 +22710,7 @@
   },
   {
     "brand_name": "Bacmax",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22719,7 +22719,7 @@
   },
   {
     "brand_name": "Bacmax",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22749,7 +22749,7 @@
   },
   {
     "brand_name": "Bacofen",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22758,7 +22758,7 @@
   },
   {
     "brand_name": "Bacofen",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -22884,15 +22884,6 @@
   },
   {
     "brand_name": "Bactikil",
-    "power": "125 mg/5 ml",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Edruc Limited",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Bactikil",
     "power": "250 mg",
     "generic_names": [
       "Cefuroxime Axetil"
@@ -22908,6 +22899,15 @@
     ],
     "manufacturer": "Edruc Limited",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Bactikil",
+    "power": "125 mg/5 ml",
+    "generic_names": [
+      "Cefuroxime Axetil"
+    ],
+    "manufacturer": "Edruc Limited",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Bactin",
@@ -22956,21 +22956,21 @@
   },
   {
     "brand_name": "Bactin",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Bactin",
     "power": "200 mg/100 ml",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "The IBN SINA Pharmaceutical PLC.",
     "dosage_form": "IV Infusion"
+  },
+  {
+    "brand_name": "Bactin",
+    "power": "250 mg/5 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Bactin D",
@@ -23003,12 +23003,12 @@
   },
   {
     "brand_name": "Bactokil",
-    "power": "250 mg",
+    "power": "125 mg/5 ml",
     "generic_names": [
       "Cephradine"
     ],
     "manufacturer": "Virgo Pharmaceuticals Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Bactokil",
@@ -23021,12 +23021,12 @@
   },
   {
     "brand_name": "Bactokil",
-    "power": "125 mg/5 ml",
+    "power": "250 mg",
     "generic_names": [
       "Cephradine"
     ],
     "manufacturer": "Virgo Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Bactolev",
@@ -23103,12 +23103,12 @@
   },
   {
     "brand_name": "Bakticef",
-    "power": "2 gm/vial",
+    "power": "500 mg/vial",
     "generic_names": [
       "Ceftriaxone Sodium"
     ],
     "manufacturer": "OSL Pharma Limited",
-    "dosage_form": "IV Injection"
+    "dosage_form": "IM Injection"
   },
   {
     "brand_name": "Bakticef",
@@ -23121,12 +23121,12 @@
   },
   {
     "brand_name": "Bakticef",
-    "power": "500 mg/vial",
+    "power": "2 gm/vial",
     "generic_names": [
       "Ceftriaxone Sodium"
     ],
     "manufacturer": "OSL Pharma Limited",
-    "dosage_form": "IM Injection"
+    "dosage_form": "IV Injection"
   },
   {
     "brand_name": "Balancia",
@@ -23300,15 +23300,6 @@
   },
   {
     "brand_name": "Barcavir",
-    "power": "0.5 mg",
-    "generic_names": [
-      "Entecavir Monohydrate"
-    ],
-    "manufacturer": "Incepta Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Barcavir",
     "power": "1 mg",
     "generic_names": [
       "Entecavir Monohydrate"
@@ -23317,6 +23308,15 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Barcavir",
+    "power": "0.5 mg",
+    "generic_names": [
+      "Entecavir Monohydrate"
+    ],
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Baricent",
     "power": "4 mg",
     "generic_names": [
@@ -23336,7 +23336,7 @@
   },
   {
     "brand_name": "Baricit",
-    "power": "4 mg",
+    "power": "2 mg",
     "generic_names": [
       "Baricitinib"
     ],
@@ -23345,7 +23345,7 @@
   },
   {
     "brand_name": "Baricit",
-    "power": "2 mg",
+    "power": "4 mg",
     "generic_names": [
       "Baricitinib"
     ],
@@ -23452,6 +23452,24 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Batib",
+    "power": "2 mg",
+    "generic_names": [
+      "Baricitinib"
+    ],
+    "manufacturer": "One Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Batib",
+    "power": "4 mg",
+    "generic_names": [
+      "Baricitinib"
+    ],
+    "manufacturer": "One Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Bavencio",
     "power": "20 mg/ml",
     "generic_names": [
@@ -23492,21 +23510,21 @@
   },
   {
     "brand_name": "Bdflox",
-    "power": "500 mg",
-    "generic_names": [
-      "Flucloxacillin Sodium"
-    ],
-    "manufacturer": "Bengal drugs Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Bdflox",
     "power": "125 mg/5 ml",
     "generic_names": [
       "Flucloxacillin Sodium"
     ],
     "manufacturer": "Bengal drugs Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Bdflox",
+    "power": "500 mg",
+    "generic_names": [
+      "Flucloxacillin Sodium"
+    ],
+    "manufacturer": "Bengal drugs Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Beclocort",
@@ -23637,21 +23655,21 @@
   },
   {
     "brand_name": "Becoson",
-    "power": "5 mg+2 mg+2 mg+20 mg",
-    "generic_names": [
-      "Vitamin B complex"
-    ],
-    "manufacturer": "Hudson Pharmaceuticals Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Becoson",
     "power": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
     "generic_names": [
       "Vitamin B complex"
     ],
     "manufacturer": "Hudson Pharmaceuticals Ltd.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Becoson",
+    "power": "5 mg+2 mg+2 mg+20 mg",
+    "generic_names": [
+      "Vitamin B complex"
+    ],
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Becoson-M",
@@ -23813,7 +23831,7 @@
   },
   {
     "brand_name": "Beklo",
-    "power": "5 mg",
+    "power": "25 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -23831,7 +23849,7 @@
   },
   {
     "brand_name": "Beklo",
-    "power": "25 mg",
+    "power": "5 mg",
     "generic_names": [
       "Baclofen"
     ],
@@ -23849,15 +23867,6 @@
   },
   {
     "brand_name": "Belinta",
-    "power": "60 mg",
-    "generic_names": [
-      "Ticagrelor"
-    ],
-    "manufacturer": "Ziska Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Belinta",
     "power": "90 mg",
     "generic_names": [
       "Ticagrelor"
@@ -23866,13 +23875,22 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Belinta",
+    "power": "60 mg",
+    "generic_names": [
+      "Ticagrelor"
+    ],
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Belocef",
-    "power": "250 mg",
+    "power": "125 mg/1.25 ml",
     "generic_names": [
       "Cephradine"
     ],
     "manufacturer": "Amico Laboratories Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Pediatric Drops"
   },
   {
     "brand_name": "Belocef",
@@ -23885,12 +23903,12 @@
   },
   {
     "brand_name": "Belocef",
-    "power": "125 mg/1.25 ml",
+    "power": "250 mg",
     "generic_names": [
       "Cephradine"
     ],
     "manufacturer": "Amico Laboratories Ltd.",
-    "dosage_form": "Pediatric Drops"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Belocef DS",
@@ -24315,6 +24333,15 @@
   },
   {
     "brand_name": "Benidon",
+    "power": "10 mg",
+    "generic_names": [
+      "Domperidone Maleate"
+    ],
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Benidon",
     "power": "5 mg/5 ml",
     "generic_names": [
       "Domperidone Maleate"
@@ -24323,10 +24350,10 @@
     "dosage_form": "Oral Suspension"
   },
   {
-    "brand_name": "Benidon",
-    "power": "10 mg",
+    "brand_name": "Benkill",
+    "power": "250 mg",
     "generic_names": [
-      "Domperidone Maleate"
+      "Cefuroxime Axetil"
     ],
     "manufacturer": "Benham Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
@@ -24341,17 +24368,8 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Benkill",
-    "power": "250 mg",
-    "generic_names": [
-      "Cefuroxime Axetil"
-    ],
-    "manufacturer": "Benham Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
     "brand_name": "Benkill CV",
-    "power": "500 mg+125 mg",
+    "power": "250 mg+62.5 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -24361,7 +24379,7 @@
   },
   {
     "brand_name": "Benkill CV",
-    "power": "250 mg+62.5 mg",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -24438,21 +24456,21 @@
   },
   {
     "brand_name": "Benocef",
-    "power": "500 mg",
-    "generic_names": [
-      "Cephradine"
-    ],
-    "manufacturer": "Benham Pharmaceuticals Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Benocef",
     "power": "125 mg/5 ml",
     "generic_names": [
       "Cephradine"
     ],
     "manufacturer": "Benham Pharmaceuticals Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Benocef",
+    "power": "500 mg",
+    "generic_names": [
+      "Cephradine"
+    ],
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Benosol",
@@ -24512,12 +24530,12 @@
   },
   {
     "brand_name": "Benprox",
-    "power": "250 mg/5 ml",
+    "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Benham Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Benprox",
@@ -24530,12 +24548,12 @@
   },
   {
     "brand_name": "Benprox",
-    "power": "500 mg",
+    "power": "250 mg/5 ml",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Benham Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Benquil",
@@ -24567,21 +24585,21 @@
   },
   {
     "brand_name": "Benvit B",
-    "power": "5 mg+2 mg+2 mg+20 mg",
-    "generic_names": [
-      "Vitamin B complex"
-    ],
-    "manufacturer": "Benham Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Benvit B",
     "power": "(5 mg+2 mg+2 mg+20 mg)/5 ml",
     "generic_names": [
       "Vitamin B complex"
     ],
     "manufacturer": "Benham Pharmaceuticals Ltd.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Benvit B",
+    "power": "5 mg+2 mg+2 mg+20 mg",
+    "generic_names": [
+      "Vitamin B complex"
+    ],
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Benvit M",
@@ -24601,7 +24619,7 @@
       "Zinc"
     ],
     "manufacturer": "Benham Pharmaceuticals Ltd.",
-    "dosage_form": "Syrup"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Benvit-Z",
@@ -24611,7 +24629,7 @@
       "Zinc"
     ],
     "manufacturer": "Benham Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Benz",
@@ -24973,6 +24991,15 @@
   },
   {
     "brand_name": "Bestcol",
+    "power": "10 mg",
+    "generic_names": [
+      "Rosuvastatin Calcium"
+    ],
+    "manufacturer": "Biopharma Limited",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Bestcol",
     "power": "20 mg",
     "generic_names": [
       "Rosuvastatin Calcium"
@@ -24983,15 +25010,6 @@
   {
     "brand_name": "Bestcol",
     "power": "5 mg",
-    "generic_names": [
-      "Rosuvastatin Calcium"
-    ],
-    "manufacturer": "Biopharma Limited",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Bestcol",
-    "power": "10 mg",
     "generic_names": [
       "Rosuvastatin Calcium"
     ],
@@ -25328,7 +25346,7 @@
       "Povidone Iodine"
     ],
     "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
-    "dosage_form": "Topical Powder"
+    "dosage_form": "Cream"
   },
   {
     "brand_name": "Betadine",
@@ -25337,7 +25355,7 @@
       "Povidone Iodine"
     ],
     "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
-    "dosage_form": "Cream"
+    "dosage_form": "Topical Powder"
   },
   {
     "brand_name": "Betadine",
@@ -25350,7 +25368,7 @@
   },
   {
     "brand_name": "Betafix",
-    "power": "5 mg",
+    "power": "2.5 mg",
     "generic_names": [
       "Bisoprolol Fumarate"
     ],
@@ -25359,7 +25377,7 @@
   },
   {
     "brand_name": "Betafix",
-    "power": "2.5 mg",
+    "power": "5 mg",
     "generic_names": [
       "Bisoprolol Fumarate"
     ],
@@ -25496,7 +25514,7 @@
       "Betamethasone Dipropionate"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Ointment"
+    "dosage_form": "Cream"
   },
   {
     "brand_name": "Betameson",
@@ -25505,7 +25523,7 @@
       "Betamethasone Dipropionate"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Cream"
+    "dosage_form": "Ointment"
   },
   {
     "brand_name": "Betameson-CL",
@@ -25651,7 +25669,7 @@
   },
   {
     "brand_name": "Betapro",
-    "power": "10 mg",
+    "power": "2.5 mg",
     "generic_names": [
       "Bisoprolol Fumarate"
     ],
@@ -25669,7 +25687,7 @@
   },
   {
     "brand_name": "Betapro",
-    "power": "2.5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Bisoprolol Fumarate"
     ],
@@ -25687,7 +25705,7 @@
   },
   {
     "brand_name": "Betasef",
-    "power": "250 mg",
+    "power": "500 mg",
     "generic_names": [
       "Cephradine"
     ],
@@ -25696,7 +25714,7 @@
   },
   {
     "brand_name": "Betasef",
-    "power": "500 mg",
+    "power": "250 mg",
     "generic_names": [
       "Cephradine"
     ],
@@ -25857,7 +25875,7 @@
   },
   {
     "brand_name": "Betmira ER",
-    "power": "50 mg",
+    "power": "25 mg",
     "generic_names": [
       "Mirabegron"
     ],
@@ -25866,7 +25884,7 @@
   },
   {
     "brand_name": "Betmira ER",
-    "power": "25 mg",
+    "power": "50 mg",
     "generic_names": [
       "Mirabegron"
     ],
@@ -26010,7 +26028,7 @@
   },
   {
     "brand_name": "BetriXa",
-    "power": "80 mg",
+    "power": "40 mg",
     "generic_names": [
       "Betrixaban"
     ],
@@ -26019,7 +26037,7 @@
   },
   {
     "brand_name": "BetriXa",
-    "power": "40 mg",
+    "power": "80 mg",
     "generic_names": [
       "Betrixaban"
     ],
@@ -27124,7 +27142,7 @@
   },
   {
     "brand_name": "Bilicir",
-    "power": "300 mg",
+    "power": "150 mg",
     "generic_names": [
       "Ursodeoxycholic Acid"
     ],
@@ -27133,7 +27151,7 @@
   },
   {
     "brand_name": "Bilicir",
-    "power": "150 mg",
+    "power": "300 mg",
     "generic_names": [
       "Ursodeoxycholic Acid"
     ],
@@ -27496,21 +27514,21 @@
   },
   {
     "brand_name": "Biocin",
-    "power": "4 mg",
-    "generic_names": [
-      "Chlorpheniramine Maleate"
-    ],
-    "manufacturer": "Biopharma Limited",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Biocin",
     "power": "2 mg/5 ml",
     "generic_names": [
       "Chlorpheniramine Maleate"
     ],
     "manufacturer": "Biopharma Limited",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Biocin",
+    "power": "4 mg",
+    "generic_names": [
+      "Chlorpheniramine Maleate"
+    ],
+    "manufacturer": "Biopharma Limited",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Bioclavid",
@@ -27789,21 +27807,21 @@
   },
   {
     "brand_name": "Biopen VK",
-    "power": "250 mg",
-    "generic_names": [
-      "Phenoxymethyl Penicillin [Penicillin V]"
-    ],
-    "manufacturer": "Biopharma Limited",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Biopen VK",
     "power": "125 mg/5 ml",
     "generic_names": [
       "Phenoxymethyl Penicillin [Penicillin V]"
     ],
     "manufacturer": "Biopharma Limited",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Biopen VK",
+    "power": "250 mg",
+    "generic_names": [
+      "Phenoxymethyl Penicillin [Penicillin V]"
+    ],
+    "manufacturer": "Biopharma Limited",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Bioplex",
@@ -27951,12 +27969,12 @@
   },
   {
     "brand_name": "Biovit",
-    "power": "5 mg+2 mg+2 mg+20 mg",
+    "power": "",
     "generic_names": [
-      "Vitamin B complex"
+      "Multivitamin [Pediatric preparation]"
     ],
     "manufacturer": "Biopharma Limited",
-    "dosage_form": "Capsule"
+    "dosage_form": "Pediatric Drops"
   },
   {
     "brand_name": "Biovit",
@@ -27969,12 +27987,12 @@
   },
   {
     "brand_name": "Biovit",
-    "power": "",
+    "power": "5 mg+2 mg+2 mg+20 mg",
     "generic_names": [
-      "Multivitamin [Pediatric preparation]"
+      "Vitamin B complex"
     ],
     "manufacturer": "Biopharma Limited",
-    "dosage_form": "Pediatric Drops"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Biovit Gold",
@@ -28135,21 +28153,21 @@
   },
   {
     "brand_name": "Biozyl",
-    "power": "400 mg",
-    "generic_names": [
-      "Metronidazole"
-    ],
-    "manufacturer": "Biopharma Limited",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Biozyl",
     "power": "200 mg/5 ml",
     "generic_names": [
       "Metronidazole"
     ],
     "manufacturer": "Biopharma Limited",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Biozyl",
+    "power": "400 mg",
+    "generic_names": [
+      "Metronidazole"
+    ],
+    "manufacturer": "Biopharma Limited",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Biozyl",
@@ -28948,21 +28966,21 @@
   },
   {
     "brand_name": "Block-T",
-    "power": "500 mg/5 ml",
-    "generic_names": [
-      "Tranexamic Acid"
-    ],
-    "manufacturer": "Drug International Ltd.",
-    "dosage_form": "IM/IV Injection"
-  },
-  {
-    "brand_name": "Block-T",
     "power": "500 mg",
     "generic_names": [
       "Tranexamic Acid"
     ],
     "manufacturer": "Drug International Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Block-T",
+    "power": "500 mg/5 ml",
+    "generic_names": [
+      "Tranexamic Acid"
+    ],
+    "manufacturer": "Drug International Ltd.",
+    "dosage_form": "IM/IV Injection"
   },
   {
     "brand_name": "Blood Plus",
@@ -29382,17 +29400,6 @@
   },
   {
     "brand_name": "Bost",
-    "power": "100 mg+200 mg+200 mcg",
-    "generic_names": [
-      "Vitamin B1",
-      "B6",
-      "B12"
-    ],
-    "manufacturer": "General Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Bost",
     "power": "(100 mg+100 mg+1 mg)/3 ml",
     "generic_names": [
       "Vitamin B1",
@@ -29401,6 +29408,17 @@
     ],
     "manufacturer": "General Pharmaceuticals Ltd.",
     "dosage_form": "IM Injection"
+  },
+  {
+    "brand_name": "Bost",
+    "power": "100 mg+200 mg+200 mcg",
+    "generic_names": [
+      "Vitamin B1",
+      "B6",
+      "B12"
+    ],
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Botox",
@@ -29413,21 +29431,21 @@
   },
   {
     "brand_name": "Boxol",
-    "power": "6 mg/ml",
-    "generic_names": [
-      "Ambroxol Hydrochloride"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Pediatric Drops"
-  },
-  {
-    "brand_name": "Boxol",
     "power": "15 mg/5 ml",
     "generic_names": [
       "Ambroxol Hydrochloride"
     ],
     "manufacturer": "Opsonin Pharma Ltd.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Boxol",
+    "power": "6 mg/ml",
+    "generic_names": [
+      "Ambroxol Hydrochloride"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Pediatric Drops"
   },
   {
     "brand_name": "Boxol SR",
@@ -29449,12 +29467,12 @@
   },
   {
     "brand_name": "BP-Z",
-    "power": "200 mg/5 ml",
+    "power": "500 mg",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Bristol Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "BP-Z",
@@ -29467,12 +29485,12 @@
   },
   {
     "brand_name": "BP-Z",
-    "power": "500 mg",
+    "power": "200 mg/5 ml",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Bristol Pharmaceuticals Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Bpcal",
@@ -29506,15 +29524,6 @@
   },
   {
     "brand_name": "Bpcare",
-    "power": "160 mg",
-    "generic_names": [
-      "Valsartan"
-    ],
-    "manufacturer": "Albion Laboratories Limited",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Bpcare",
     "power": "80 mg",
     "generic_names": [
       "Valsartan"
@@ -29523,13 +29532,13 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Bpclox",
-    "power": "500 mg",
+    "brand_name": "Bpcare",
+    "power": "160 mg",
     "generic_names": [
-      "Cloxacillin Sodium"
+      "Valsartan"
     ],
-    "manufacturer": "Bristol Pharmaceuticals Ltd.",
-    "dosage_form": "Capsule"
+    "manufacturer": "Albion Laboratories Limited",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Bpclox",
@@ -29539,6 +29548,15 @@
     ],
     "manufacturer": "Bristol Pharmaceuticals Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Bpclox",
+    "power": "500 mg",
+    "generic_names": [
+      "Cloxacillin Sodium"
+    ],
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Bpdon",
@@ -29625,7 +29643,7 @@
   },
   {
     "brand_name": "Bpxen",
-    "power": "250 mg",
+    "power": "500 mg",
     "generic_names": [
       "Naproxen Sodium"
     ],
@@ -29634,7 +29652,7 @@
   },
   {
     "brand_name": "Bpxen",
-    "power": "500 mg",
+    "power": "250 mg",
     "generic_names": [
       "Naproxen Sodium"
     ],
@@ -29652,12 +29670,12 @@
   },
   {
     "brand_name": "Brace",
-    "power": "250 mg",
+    "power": "125 mg/5 ml",
     "generic_names": [
       "Cephradine"
     ],
     "manufacturer": "Hallmark Pharmaceuticals Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Brace",
@@ -29670,16 +29688,16 @@
   },
   {
     "brand_name": "Brace",
-    "power": "125 mg/5 ml",
+    "power": "250 mg",
     "generic_names": [
       "Cephradine"
     ],
     "manufacturer": "Hallmark Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Breasy",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -29688,7 +29706,7 @@
   },
   {
     "brand_name": "Breasy",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Montelukast Sodium"
     ],
@@ -29772,21 +29790,21 @@
   },
   {
     "brand_name": "Breton",
-    "power": "1 mg/5 ml",
-    "generic_names": [
-      "Tulobuterol Hydrochloride"
-    ],
-    "manufacturer": "Drug International Ltd.",
-    "dosage_form": "Syrup"
-  },
-  {
-    "brand_name": "Breton",
     "power": "2 mg",
     "generic_names": [
       "Tulobuterol Hydrochloride"
     ],
     "manufacturer": "Drug International Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Breton",
+    "power": "1 mg/5 ml",
+    "generic_names": [
+      "Tulobuterol Hydrochloride"
+    ],
+    "manufacturer": "Drug International Ltd.",
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Brevipil",
@@ -31058,21 +31076,21 @@
   },
   {
     "brand_name": "Budicort",
-    "power": "0.5 mg/2 ml",
-    "generic_names": [
-      "Budesonide (Nebuliser Suspension)"
-    ],
-    "manufacturer": "Incepta Pharmaceuticals Ltd.",
-    "dosage_form": "Nebuliser Suspension"
-  },
-  {
-    "brand_name": "Budicort",
     "power": "100 mcg/spray",
     "generic_names": [
       "Budesonide (Nasal Spray)"
     ],
     "manufacturer": "Incepta Pharmaceuticals Ltd.",
     "dosage_form": "Nasal Spray"
+  },
+  {
+    "brand_name": "Budicort",
+    "power": "0.5 mg/2 ml",
+    "generic_names": [
+      "Budesonide (Nebuliser Suspension)"
+    ],
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "Nebuliser Suspension"
   },
   {
     "brand_name": "Budicort ER",
@@ -31585,7 +31603,7 @@
   },
   {
     "brand_name": "Butapan",
-    "power": "20 mg",
+    "power": "10 mg",
     "generic_names": [
       "Hyoscine Butylbromide"
     ],
@@ -31594,7 +31612,7 @@
   },
   {
     "brand_name": "Butapan",
-    "power": "10 mg",
+    "power": "20 mg",
     "generic_names": [
       "Hyoscine Butylbromide"
     ],
@@ -31772,7 +31790,7 @@
       "Zinc"
     ],
     "manufacturer": "Nipa Pharmaceuticals Ltd.",
-    "dosage_form": "Syrup"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Buzz",
@@ -31782,7 +31800,7 @@
       "Zinc"
     ],
     "manufacturer": "Nipa Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Bygerd",
@@ -32337,21 +32355,21 @@
   },
   {
     "brand_name": "Cal",
-    "power": "250 mg",
-    "generic_names": [
-      "Calcium Carbonate"
-    ],
-    "manufacturer": "Pacific Pharmaceuticals Ltd.",
-    "dosage_form": "Chewable Tablet"
-  },
-  {
-    "brand_name": "Cal",
     "power": "500 mg",
     "generic_names": [
       "Calcium Carbonate"
     ],
     "manufacturer": "Pacific Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cal",
+    "power": "250 mg",
+    "generic_names": [
+      "Calcium Carbonate"
+    ],
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "dosage_form": "Chewable Tablet"
   },
   {
     "brand_name": "Cal D",
@@ -32606,7 +32624,7 @@
   },
   {
     "brand_name": "Calbostar",
-    "power": "400 mg",
+    "power": "740 mg",
     "generic_names": [
       "Calcium Orotate"
     ],
@@ -32615,7 +32633,7 @@
   },
   {
     "brand_name": "Calbostar",
-    "power": "740 mg",
+    "power": "400 mg",
     "generic_names": [
       "Calcium Orotate"
     ],
@@ -33361,6 +33379,16 @@
   },
   {
     "brand_name": "Calnor",
+    "power": "5 mg+20 mg",
+    "generic_names": [
+      "Amlodipine Besilate",
+      "Olmesartan Medoxomil"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Calnor",
     "power": "10 mg+40 mg",
     "generic_names": [
       "Amlodipine Besilate",
@@ -33381,16 +33409,6 @@
   },
   {
     "brand_name": "Calnor",
-    "power": "5 mg+20 mg",
-    "generic_names": [
-      "Amlodipine Besilate",
-      "Olmesartan Medoxomil"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Calnor",
     "power": "5 mg+40 mg",
     "generic_names": [
       "Amlodipine Besilate",
@@ -33401,7 +33419,7 @@
   },
   {
     "brand_name": "Calock",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Amlodipine Besilate"
     ],
@@ -33410,7 +33428,7 @@
   },
   {
     "brand_name": "Calock",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Amlodipine Besilate"
     ],
@@ -33587,7 +33605,7 @@
   },
   {
     "brand_name": "Calpress",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Amlodipine Besilate"
     ],
@@ -33596,7 +33614,7 @@
   },
   {
     "brand_name": "Calpress",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Amlodipine Besilate"
     ],
@@ -33766,7 +33784,7 @@
   },
   {
     "brand_name": "Calvasc",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Amlodipine Besilate"
     ],
@@ -33775,7 +33793,7 @@
   },
   {
     "brand_name": "Calvasc",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Amlodipine Besilate"
     ],
@@ -33823,7 +33841,7 @@
   },
   {
     "brand_name": "Camlodin Plus",
-    "power": "5 mg+50 mg",
+    "power": "5 mg+25 mg",
     "generic_names": [
       "Amlodipine Besilate",
       "Atenolol"
@@ -33833,7 +33851,7 @@
   },
   {
     "brand_name": "Camlodin Plus",
-    "power": "5 mg+25 mg",
+    "power": "5 mg+50 mg",
     "generic_names": [
       "Amlodipine Besilate",
       "Atenolol"
@@ -34013,16 +34031,7 @@
   },
   {
     "brand_name": "Canazole",
-    "power": "50 mg/5 ml",
-    "generic_names": [
-      "Fluconazole"
-    ],
-    "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Canazole",
-    "power": "200 mg",
+    "power": "50 mg",
     "generic_names": [
       "Fluconazole"
     ],
@@ -34040,12 +34049,21 @@
   },
   {
     "brand_name": "Canazole",
-    "power": "50 mg",
+    "power": "200 mg",
     "generic_names": [
       "Fluconazole"
     ],
     "manufacturer": "Advanced Chemical Industries PLC.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Canazole",
+    "power": "50 mg/5 ml",
+    "generic_names": [
+      "Fluconazole"
+    ],
+    "manufacturer": "Advanced Chemical Industries PLC.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Candela",
@@ -34115,7 +34133,7 @@
   },
   {
     "brand_name": "Candid",
-    "power": "150 mg",
+    "power": "50 mg",
     "generic_names": [
       "Fluconazole"
     ],
@@ -34124,7 +34142,7 @@
   },
   {
     "brand_name": "Candid",
-    "power": "50 mg",
+    "power": "150 mg",
     "generic_names": [
       "Fluconazole"
     ],
@@ -34199,12 +34217,12 @@
   },
   {
     "brand_name": "Candinil",
-    "power": "50 mg/5 ml",
+    "power": "50 mg",
     "generic_names": [
       "Fluconazole"
     ],
     "manufacturer": "Healthcare Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Candinil",
@@ -34217,12 +34235,12 @@
   },
   {
     "brand_name": "Candinil",
-    "power": "50 mg",
+    "power": "50 mg/5 ml",
     "generic_names": [
       "Fluconazole"
     ],
     "manufacturer": "Healthcare Pharmaceuticals Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Candinil",
@@ -34478,6 +34496,15 @@
       "Flunarizine"
     ],
     "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Capixa",
+    "power": "500 mg",
+    "generic_names": [
+      "Capecitabine"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
     "dosage_form": "Tablet"
   },
   {
@@ -35574,15 +35601,6 @@
   },
   {
     "brand_name": "Cardovan",
-    "power": "160 mg",
-    "generic_names": [
-      "Valsartan"
-    ],
-    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cardovan",
     "power": "80 mg",
     "generic_names": [
       "Valsartan"
@@ -35591,8 +35609,17 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Cardovan",
+    "power": "160 mg",
+    "generic_names": [
+      "Valsartan"
+    ],
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Cardovan Plus",
-    "power": "160 mg+12.5 mg",
+    "power": "80 mg+12.5 mg",
     "generic_names": [
       "Valsartan",
       "Hydrochlorothiazide"
@@ -35602,7 +35629,7 @@
   },
   {
     "brand_name": "Cardovan Plus",
-    "power": "80 mg+12.5 mg",
+    "power": "160 mg+12.5 mg",
     "generic_names": [
       "Valsartan",
       "Hydrochlorothiazide"
@@ -36726,7 +36753,7 @@
   },
   {
     "brand_name": "Cavir",
-    "power": "1 mg",
+    "power": "0.5 mg",
     "generic_names": [
       "Entecavir Monohydrate"
     ],
@@ -36735,7 +36762,7 @@
   },
   {
     "brand_name": "Cavir",
-    "power": "0.5 mg",
+    "power": "1 mg",
     "generic_names": [
       "Entecavir Monohydrate"
     ],
@@ -40209,7 +40236,7 @@
   },
   {
     "brand_name": "Centradol",
-    "power": "75 mg",
+    "power": "50 mg",
     "generic_names": [
       "Tapentadol Hydrochloride"
     ],
@@ -40218,7 +40245,7 @@
   },
   {
     "brand_name": "Centradol",
-    "power": "50 mg",
+    "power": "75 mg",
     "generic_names": [
       "Tapentadol Hydrochloride"
     ],
@@ -40600,21 +40627,21 @@
   },
   {
     "brand_name": "Ceprocon",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Concord Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Ceprocon",
     "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Concord Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Ceprocon",
+    "power": "250 mg/5 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Ceproval",
@@ -40709,12 +40736,12 @@
   },
   {
     "brand_name": "Cero",
-    "power": "500 mg",
+    "power": "0.3%",
     "generic_names": [
-      "Ciprofloxacin"
+      "Ciprofloxacin (Ophthalmic)"
     ],
     "manufacturer": "Gaco Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Ophthalmic Solution"
   },
   {
     "brand_name": "Cero",
@@ -40727,12 +40754,12 @@
   },
   {
     "brand_name": "Cero",
-    "power": "0.3%",
+    "power": "500 mg",
     "generic_names": [
-      "Ciprofloxacin (Ophthalmic)"
+      "Ciprofloxacin"
     ],
     "manufacturer": "Gaco Pharmaceuticals Ltd.",
-    "dosage_form": "Ophthalmic Solution"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Cero-HC",
@@ -41210,21 +41237,21 @@
   },
   {
     "brand_name": "Cetol",
-    "power": "500 mg",
-    "generic_names": [
-      "Paracetamol"
-    ],
-    "manufacturer": "Aztec Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cetol",
     "power": "120 mg/5 ml",
     "generic_names": [
       "Paracetamol"
     ],
     "manufacturer": "Aztec Pharmaceuticals Ltd.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Cetol",
+    "power": "500 mg",
+    "generic_names": [
+      "Paracetamol"
+    ],
+    "manufacturer": "Aztec Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Cetox Plus",
@@ -41557,7 +41584,7 @@
   },
   {
     "brand_name": "Chear",
-    "power": "25 mg",
+    "power": "100 mg",
     "generic_names": [
       "Sertraline Hydrochloride"
     ],
@@ -41575,7 +41602,7 @@
   },
   {
     "brand_name": "Chear",
-    "power": "100 mg",
+    "power": "25 mg",
     "generic_names": [
       "Sertraline Hydrochloride"
     ],
@@ -41714,21 +41741,21 @@
   },
   {
     "brand_name": "Chlorool",
-    "power": "125 mg/5 ml",
-    "generic_names": [
-      "Chloramphenicol (Oral)"
-    ],
-    "manufacturer": "Seema Pharmaceuticals Ltd.",
-    "dosage_form": "Oral Suspension"
-  },
-  {
-    "brand_name": "Chlorool",
     "power": "250 mg",
     "generic_names": [
       "Chloramphenicol (Oral)"
     ],
     "manufacturer": "Seema Pharmaceuticals Ltd.",
     "dosage_form": "Capsule"
+  },
+  {
+    "brand_name": "Chlorool",
+    "power": "125 mg/5 ml",
+    "generic_names": [
+      "Chloramphenicol (Oral)"
+    ],
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "dosage_form": "Oral Suspension"
   },
   {
     "brand_name": "Chlorosol",
@@ -41769,15 +41796,6 @@
   },
   {
     "brand_name": "Chlorphen",
-    "power": "1%",
-    "generic_names": [
-      "Chloramphenicol (Ophthalmic)"
-    ],
-    "manufacturer": "Nipa Pharmaceuticals Ltd.",
-    "dosage_form": "Ophthalmic Ointment"
-  },
-  {
-    "brand_name": "Chlorphen",
     "power": "5%+1%",
     "generic_names": [
       "Chloramphenicol",
@@ -41785,6 +41803,15 @@
     ],
     "manufacturer": "Nipa Pharmaceuticals Ltd.",
     "dosage_form": "Ear Drop"
+  },
+  {
+    "brand_name": "Chlorphen",
+    "power": "1%",
+    "generic_names": [
+      "Chloramphenicol (Ophthalmic)"
+    ],
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "dosage_form": "Ophthalmic Ointment"
   },
   {
     "brand_name": "Chlorpheniramine",
@@ -41806,7 +41833,7 @@
   },
   {
     "brand_name": "Cholcut",
-    "power": "5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Rosuvastatin Calcium"
     ],
@@ -41815,7 +41842,7 @@
   },
   {
     "brand_name": "Cholcut",
-    "power": "10 mg",
+    "power": "5 mg",
     "generic_names": [
       "Rosuvastatin Calcium"
     ],
@@ -42147,12 +42174,12 @@
   },
   {
     "brand_name": "Ciflox",
-    "power": "500 mg",
+    "power": "0.3%",
     "generic_names": [
-      "Ciprofloxacin"
+      "Ciprofloxacin (Ophthalmic)"
     ],
     "manufacturer": "Reman Drug Laboratories Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Ophthalmic Solution"
   },
   {
     "brand_name": "Ciflox",
@@ -42165,12 +42192,12 @@
   },
   {
     "brand_name": "Ciflox",
-    "power": "0.3%",
+    "power": "500 mg",
     "generic_names": [
-      "Ciprofloxacin (Ophthalmic)"
+      "Ciprofloxacin"
     ],
     "manufacturer": "Reman Drug Laboratories Ltd.",
-    "dosage_form": "Ophthalmic Solution"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Ciko",
@@ -42391,21 +42418,21 @@
   },
   {
     "brand_name": "Cilocin",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Pacific Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Cilocin",
     "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Pacific Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cilocin",
+    "power": "250 mg/5 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Cilosta",
@@ -42519,7 +42546,7 @@
   },
   {
     "brand_name": "Cinamycin",
-    "power": "300 mg",
+    "power": "150 mg",
     "generic_names": [
       "Clindamycin"
     ],
@@ -42528,7 +42555,7 @@
   },
   {
     "brand_name": "Cinamycin",
-    "power": "150 mg",
+    "power": "300 mg",
     "generic_names": [
       "Clindamycin"
     ],
@@ -42778,16 +42805,7 @@
   },
   {
     "brand_name": "Cipcin",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Biopharma Limited",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Cipcin",
-    "power": "750 mg",
+    "power": "250 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
@@ -42805,12 +42823,21 @@
   },
   {
     "brand_name": "Cipcin",
-    "power": "250 mg",
+    "power": "750 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Biopharma Limited",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cipcin",
+    "power": "250 mg/5 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Biopharma Limited",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Cipcin",
@@ -42914,12 +42941,12 @@
   },
   {
     "brand_name": "Ciprin",
-    "power": "500 mg",
+    "power": "0.3%",
     "generic_names": [
-      "Ciprofloxacin"
+      "Ciprofloxacin (Ophthalmic)"
     ],
     "manufacturer": "Nipa Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Ophthalmic Solution"
   },
   {
     "brand_name": "Ciprin",
@@ -42932,66 +42959,39 @@
   },
   {
     "brand_name": "Ciprin",
+    "power": "500 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cipro",
+    "power": "500 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cipro",
+    "power": "250 mg/5 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Cipro-A",
     "power": "0.3%",
     "generic_names": [
       "Ciprofloxacin (Ophthalmic)"
     ],
-    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "manufacturer": "ACME Laboratories Ltd.",
     "dosage_form": "Ophthalmic Solution"
-  },
-  {
-    "brand_name": "Cipro",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Apollo Pharmaceutical Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Cipro",
-    "power": "500 mg",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Apollo Pharmaceutical Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cipro-A",
-    "power": "200 mg/100 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "ACME Laboratories Ltd.",
-    "dosage_form": "IV Infusion"
-  },
-  {
-    "brand_name": "Cipro-A",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "ACME Laboratories Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Cipro-A",
-    "power": "750 mg",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "ACME Laboratories Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cipro-A",
-    "power": "500 mg",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "ACME Laboratories Ltd.",
-    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Cipro-A",
@@ -43004,12 +43004,39 @@
   },
   {
     "brand_name": "Cipro-A",
-    "power": "0.3%",
+    "power": "500 mg",
     "generic_names": [
-      "Ciprofloxacin (Ophthalmic)"
+      "Ciprofloxacin"
     ],
     "manufacturer": "ACME Laboratories Ltd.",
-    "dosage_form": "Ophthalmic Solution"
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cipro-A",
+    "power": "750 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "ACME Laboratories Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cipro-A",
+    "power": "250 mg/5 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "ACME Laboratories Ltd.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Cipro-A",
+    "power": "200 mg/100 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "ACME Laboratories Ltd.",
+    "dosage_form": "IV Infusion"
   },
   {
     "brand_name": "Cipro-C",
@@ -43050,7 +43077,7 @@
   },
   {
     "brand_name": "Cipro-M",
-    "power": "750 mg",
+    "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
@@ -43059,7 +43086,7 @@
   },
   {
     "brand_name": "Cipro-M",
-    "power": "500 mg",
+    "power": "750 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
@@ -43077,21 +43104,21 @@
   },
   {
     "brand_name": "Cipro-S",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Seema Pharmaceuticals Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Cipro-S",
     "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Seema Pharmaceuticals Ltd.",
     "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cipro-S",
+    "power": "250 mg/5 ml",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Ciproaid",
@@ -43140,15 +43167,6 @@
   },
   {
     "brand_name": "Ciprocap",
-    "power": "500 mg",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Sonear Laboratories Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Ciprocap",
     "power": "250 mg",
     "generic_names": [
       "Ciprofloxacin"
@@ -43157,13 +43175,40 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Ciprocap",
+    "power": "500 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Sonear Laboratories Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Ciprocin",
-    "power": "250 mg/5 ml",
+    "power": "0.3%",
+    "generic_names": [
+      "Ciprofloxacin (Ophthalmic)"
+    ],
+    "manufacturer": "Square Pharmaceuticals PLC.",
+    "dosage_form": "Ophthalmic Solution"
+  },
+  {
+    "brand_name": "Ciprocin",
+    "power": "250 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Ciprocin",
+    "power": "500 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Square Pharmaceuticals PLC.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Ciprocin",
@@ -43176,30 +43221,12 @@
   },
   {
     "brand_name": "Ciprocin",
-    "power": "500 mg",
+    "power": "250 mg/5 ml",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Ciprocin",
-    "power": "250 mg",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Ciprocin",
-    "power": "0.3%",
-    "generic_names": [
-      "Ciprofloxacin (Ophthalmic)"
-    ],
-    "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Ophthalmic Solution"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Ciprocin",
@@ -43285,6 +43312,15 @@
   },
   {
     "brand_name": "Ciprolyn",
+    "power": "500 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Ciprolyn",
     "power": "250 mg/5 ml",
     "generic_names": [
       "Ciprofloxacin"
@@ -43293,17 +43329,8 @@
     "dosage_form": "Powder for Suspension"
   },
   {
-    "brand_name": "Ciprolyn",
-    "power": "500 mg",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Cosmic Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
     "brand_name": "Ciprom",
-    "power": "500 mg",
+    "power": "250 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
@@ -43312,7 +43339,7 @@
   },
   {
     "brand_name": "Ciprom",
-    "power": "250 mg",
+    "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
@@ -43330,7 +43357,7 @@
   },
   {
     "brand_name": "Cipromet",
-    "power": "500 mg",
+    "power": "250 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
@@ -43339,11 +43366,20 @@
   },
   {
     "brand_name": "Cipromet",
-    "power": "250 mg",
+    "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
     ],
     "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Cipron",
+    "power": "500 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Edruc Limited",
     "dosage_form": "Tablet"
   },
   {
@@ -43354,15 +43390,6 @@
     ],
     "manufacturer": "Edruc Limited",
     "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Cipron",
-    "power": "500 mg",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Edruc Limited",
-    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Cipronaaf",
@@ -43384,15 +43411,6 @@
   },
   {
     "brand_name": "Cipronil",
-    "power": "250 mg/5 ml",
-    "generic_names": [
-      "Ciprofloxacin"
-    ],
-    "manufacturer": "Silva Pharmaceuticals PLC.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Cipronil",
     "power": "500 mg",
     "generic_names": [
       "Ciprofloxacin"
@@ -43401,13 +43419,22 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Cipronor",
+    "brand_name": "Cipronil",
     "power": "250 mg/5 ml",
     "generic_names": [
       "Ciprofloxacin"
     ],
-    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "manufacturer": "Silva Pharmaceuticals PLC.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Cipronor",
+    "power": "500 mg",
+    "generic_names": [
+      "Ciprofloxacin"
+    ],
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Cipronor",
@@ -43754,7 +43781,7 @@
   },
   {
     "brand_name": "Cispenam",
-    "power": "(500 mg+500 mg)/vial",
+    "power": "(250 mg+250 mg)/vial",
     "generic_names": [
       "Imipenem",
       "Cilastatin"
@@ -43764,7 +43791,7 @@
   },
   {
     "brand_name": "Cispenam",
-    "power": "(250 mg+250 mg)/vial",
+    "power": "(500 mg+500 mg)/vial",
     "generic_names": [
       "Imipenem",
       "Cilastatin"
@@ -44198,7 +44225,7 @@
   },
   {
     "brand_name": "Clacef",
-    "power": "125 mg+31.25 mg",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -44218,7 +44245,7 @@
   },
   {
     "brand_name": "Clacef",
-    "power": "500 mg+125 mg",
+    "power": "125 mg+31.25 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -44521,15 +44548,6 @@
   },
   {
     "brand_name": "Clarith",
-    "power": "125 mg/5 ml",
-    "generic_names": [
-      "Clarithromycin"
-    ],
-    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Clarith",
     "power": "500 mg",
     "generic_names": [
       "Clarithromycin"
@@ -44538,13 +44556,13 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Clarizol",
-    "power": "1%",
+    "brand_name": "Clarith",
+    "power": "125 mg/5 ml",
     "generic_names": [
-      "Clotrimazole (Topical)"
+      "Clarithromycin"
     ],
-    "manufacturer": "Incepta Pharmaceuticals Ltd.",
-    "dosage_form": "Topical Solution"
+    "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Clarizol",
@@ -44554,6 +44572,15 @@
     ],
     "manufacturer": "Incepta Pharmaceuticals Ltd.",
     "dosage_form": "Cream"
+  },
+  {
+    "brand_name": "Clarizol",
+    "power": "1%",
+    "generic_names": [
+      "Clotrimazole (Topical)"
+    ],
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "Topical Solution"
   },
   {
     "brand_name": "Clarizol",
@@ -44662,7 +44689,7 @@
   },
   {
     "brand_name": "Clavoxil",
-    "power": "250 mg+125 mg",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Amoxicillin",
       "Clavulanic Acid"
@@ -44672,7 +44699,7 @@
   },
   {
     "brand_name": "Clavoxil",
-    "power": "500 mg+125 mg",
+    "power": "250 mg+125 mg",
     "generic_names": [
       "Amoxicillin",
       "Clavulanic Acid"
@@ -44682,7 +44709,7 @@
   },
   {
     "brand_name": "Clavucure",
-    "power": "250 mg+62.5 mg",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -44692,7 +44719,7 @@
   },
   {
     "brand_name": "Clavucure",
-    "power": "500 mg+125 mg",
+    "power": "250 mg+62.5 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -44742,7 +44769,7 @@
   },
   {
     "brand_name": "Clavurox",
-    "power": "500 mg+125 mg",
+    "power": "250 mg+62.5 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -44752,12 +44779,42 @@
   },
   {
     "brand_name": "Clavurox",
-    "power": "250 mg+62.5 mg",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
     ],
     "manufacturer": "Popular Pharmaceuticals PLC.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Clavusef",
+    "power": "(125 mg+31.25 mg)/5 ml",
+    "generic_names": [
+      "Cefuroxime Axetil",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Clavusef",
+    "power": "500 mg+125 mg",
+    "generic_names": [
+      "Cefuroxime Axetil",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Clavusef",
+    "power": "250 mg+62.5 mg",
+    "generic_names": [
+      "Cefuroxime Axetil",
+      "Clavulanic Acid"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
     "dosage_form": "Tablet"
   },
   {
@@ -44771,44 +44828,14 @@
     "dosage_form": "Tablet"
   },
   {
-    "brand_name": "Clavusef",
-    "power": "250 mg+62.5 mg",
-    "generic_names": [
-      "Cefuroxime Axetil",
-      "Clavulanic Acid"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Clavusef",
-    "power": "500 mg+125 mg",
-    "generic_names": [
-      "Cefuroxime Axetil",
-      "Clavulanic Acid"
-    ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Clavusef",
+    "brand_name": "Clavutil",
     "power": "(125 mg+31.25 mg)/5 ml",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
     ],
-    "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Powder for Suspension"
-  },
-  {
-    "brand_name": "Clavutil",
-    "power": "500 mg+125 mg",
-    "generic_names": [
-      "Cefuroxime Axetil",
-      "Clavulanic Acid"
-    ],
     "manufacturer": "Apex Pharma Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Powder for Suspension"
   },
   {
     "brand_name": "Clavutil",
@@ -44822,13 +44849,13 @@
   },
   {
     "brand_name": "Clavutil",
-    "power": "(125 mg+31.25 mg)/5 ml",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
     ],
     "manufacturer": "Apex Pharma Ltd.",
-    "dosage_form": "Powder for Suspension"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Clavuxet",
@@ -44842,7 +44869,7 @@
   },
   {
     "brand_name": "Clavuxim",
-    "power": "250 mg+62.5 mg",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -44852,7 +44879,7 @@
   },
   {
     "brand_name": "Clavuxim",
-    "power": "500 mg+125 mg",
+    "power": "250 mg+62.5 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -45119,7 +45146,7 @@
   },
   {
     "brand_name": "Clepam",
-    "power": "1 mg",
+    "power": "2 mg",
     "generic_names": [
       "Clonazepam"
     ],
@@ -45128,7 +45155,7 @@
   },
   {
     "brand_name": "Clepam",
-    "power": "2 mg",
+    "power": "1 mg",
     "generic_names": [
       "Clonazepam"
     ],
@@ -45310,7 +45337,7 @@
   },
   {
     "brand_name": "Clindaben",
-    "power": "300 mg",
+    "power": "150 mg",
     "generic_names": [
       "Clindamycin"
     ],
@@ -45319,7 +45346,7 @@
   },
   {
     "brand_name": "Clindaben",
-    "power": "150 mg",
+    "power": "300 mg",
     "generic_names": [
       "Clindamycin"
     ],
@@ -45328,7 +45355,7 @@
   },
   {
     "brand_name": "Clindacap",
-    "power": "150 mg",
+    "power": "300 mg",
     "generic_names": [
       "Clindamycin"
     ],
@@ -45337,7 +45364,7 @@
   },
   {
     "brand_name": "Clindacap",
-    "power": "300 mg",
+    "power": "150 mg",
     "generic_names": [
       "Clindamycin"
     ],
@@ -45686,21 +45713,21 @@
   },
   {
     "brand_name": "Clix",
-    "power": "500 mg",
-    "generic_names": [
-      "Clarithromycin"
-    ],
-    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Clix",
     "power": "125 mg/5 ml",
     "generic_names": [
       "Clarithromycin"
     ],
     "manufacturer": "Eskayef Pharmaceuticals Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Clix",
+    "power": "500 mg",
+    "generic_names": [
+      "Clarithromycin"
+    ],
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Clizin",
@@ -45745,7 +45772,7 @@
       "Clobetasone Butyrate"
     ],
     "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Cream"
+    "dosage_form": "Ointment"
   },
   {
     "brand_name": "Clobecort",
@@ -45754,7 +45781,7 @@
       "Clobetasone Butyrate"
     ],
     "manufacturer": "Opsonin Pharma Ltd.",
-    "dosage_form": "Ointment"
+    "dosage_form": "Cream"
   },
   {
     "brand_name": "Clobederm",
@@ -47091,21 +47118,21 @@
   },
   {
     "brand_name": "Cloxacin",
-    "power": "500 mg",
-    "generic_names": [
-      "Cloxacillin Sodium"
-    ],
-    "manufacturer": "Pharmadesh Laboratories Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Cloxacin",
     "power": "125 mg/5 ml",
     "generic_names": [
       "Cloxacillin Sodium"
     ],
     "manufacturer": "Pharmadesh Laboratories Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Cloxacin",
+    "power": "500 mg",
+    "generic_names": [
+      "Cloxacillin Sodium"
+    ],
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Cloxafu",
@@ -47195,7 +47222,7 @@
       "Clobetasol Propionate"
     ],
     "manufacturer": "Team Pharmaceuticals Ltd.",
-    "dosage_form": "Ointment"
+    "dosage_form": "Cream"
   },
   {
     "brand_name": "Clozema",
@@ -47204,7 +47231,7 @@
       "Clobetasol Propionate"
     ],
     "manufacturer": "Team Pharmaceuticals Ltd.",
-    "dosage_form": "Cream"
+    "dosage_form": "Ointment"
   },
   {
     "brand_name": "Clozep",
@@ -47245,21 +47272,21 @@
   },
   {
     "brand_name": "Clozyl",
-    "power": "400 mg",
-    "generic_names": [
-      "Metronidazole"
-    ],
-    "manufacturer": "Team Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Clozyl",
     "power": "200 mg/5 ml",
     "generic_names": [
       "Metronidazole"
     ],
     "manufacturer": "Team Pharmaceuticals Ltd.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Clozyl",
+    "power": "400 mg",
+    "generic_names": [
+      "Metronidazole"
+    ],
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "CMC",
@@ -47421,7 +47448,7 @@
   },
   {
     "brand_name": "Co-dopa CR",
-    "power": "25 mg+100 mg",
+    "power": "50 mg+200 mg",
     "generic_names": [
       "Carbidopa",
       "Levodopa (Prolonged release)"
@@ -47431,7 +47458,7 @@
   },
   {
     "brand_name": "Co-dopa CR",
-    "power": "50 mg+200 mg",
+    "power": "25 mg+100 mg",
     "generic_names": [
       "Carbidopa",
       "Levodopa (Prolonged release)"
@@ -47557,7 +47584,7 @@
   },
   {
     "brand_name": "Coderin",
-    "power": "10 mg+240 mg",
+    "power": "5 mg+120 mg",
     "generic_names": [
       "Loratadine",
       "Pseudoephedrine"
@@ -47567,7 +47594,7 @@
   },
   {
     "brand_name": "Coderin",
-    "power": "5 mg+120 mg",
+    "power": "10 mg+240 mg",
     "generic_names": [
       "Loratadine",
       "Pseudoephedrine"
@@ -47988,7 +48015,7 @@
   },
   {
     "brand_name": "Colistimethate (CMS)",
-    "power": "1 MIU (34 mg)",
+    "power": "4.5 MIU (150 mg)",
     "generic_names": [
       "Colistimethate Sodium"
     ],
@@ -47997,7 +48024,7 @@
   },
   {
     "brand_name": "Colistimethate (CMS)",
-    "power": "4.5 MIU (150 mg)",
+    "power": "1 MIU (34 mg)",
     "generic_names": [
       "Colistimethate Sodium"
     ],
@@ -48418,7 +48445,7 @@
   },
   {
     "brand_name": "Comfy",
-    "power": "2 mg",
+    "power": "0.5 mg",
     "generic_names": [
       "Clonazepam"
     ],
@@ -48427,7 +48454,7 @@
   },
   {
     "brand_name": "Comfy",
-    "power": "0.5 mg",
+    "power": "2 mg",
     "generic_names": [
       "Clonazepam"
     ],
@@ -48720,7 +48747,7 @@
   },
   {
     "brand_name": "Conpan",
-    "power": "2 mg",
+    "power": "0.5 mg",
     "generic_names": [
       "Clonazepam"
     ],
@@ -48729,7 +48756,7 @@
   },
   {
     "brand_name": "Conpan",
-    "power": "0.5 mg",
+    "power": "2 mg",
     "generic_names": [
       "Clonazepam"
     ],
@@ -49057,15 +49084,6 @@
   },
   {
     "brand_name": "Copadox",
-    "power": "400 mg",
-    "generic_names": [
-      "Doxophylline"
-    ],
-    "manufacturer": "Somatec Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Copadox",
     "power": "200 mg",
     "generic_names": [
       "Doxophylline"
@@ -49074,8 +49092,17 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Copadox",
+    "power": "400 mg",
+    "generic_names": [
+      "Doxophylline"
+    ],
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Cope",
-    "power": "25 mg",
+    "power": "100 mg",
     "generic_names": [
       "Clozapine"
     ],
@@ -49084,7 +49111,7 @@
   },
   {
     "brand_name": "Cope",
-    "power": "100 mg",
+    "power": "25 mg",
     "generic_names": [
       "Clozapine"
     ],
@@ -49149,7 +49176,7 @@
       "Nystatin"
     ],
     "manufacturer": "Renata PLC.",
-    "dosage_form": "Cream"
+    "dosage_form": "Ointment"
   },
   {
     "brand_name": "Copnat-N",
@@ -49160,11 +49187,11 @@
       "Nystatin"
     ],
     "manufacturer": "Renata PLC.",
-    "dosage_form": "Ointment"
+    "dosage_form": "Cream"
   },
   {
     "brand_name": "Coport",
-    "power": "10 mg",
+    "power": "25 mg",
     "generic_names": [
       "Empagliflozin"
     ],
@@ -49173,7 +49200,7 @@
   },
   {
     "brand_name": "Coport",
-    "power": "25 mg",
+    "power": "10 mg",
     "generic_names": [
       "Empagliflozin"
     ],
@@ -49814,15 +49841,6 @@
   },
   {
     "brand_name": "Cordarone",
-    "power": "100 mg",
-    "generic_names": [
-      "Amiodarone Hydrochloride"
-    ],
-    "manufacturer": "Synovia Pharma PLC.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cordarone",
     "power": "200 mg",
     "generic_names": [
       "Amiodarone Hydrochloride"
@@ -49831,8 +49849,17 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Cordarone",
+    "power": "100 mg",
+    "generic_names": [
+      "Amiodarone Hydrochloride"
+    ],
+    "manufacturer": "Synovia Pharma PLC.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Cordef",
-    "power": "6 mg",
+    "power": "24 mg",
     "generic_names": [
       "Deflazacort"
     ],
@@ -49841,7 +49868,7 @@
   },
   {
     "brand_name": "Cordef",
-    "power": "24 mg",
+    "power": "6 mg",
     "generic_names": [
       "Deflazacort"
     ],
@@ -49895,7 +49922,7 @@
   },
   {
     "brand_name": "Corlift",
-    "power": "2.5 mg",
+    "power": "10 mg",
     "generic_names": [
       "Vericiguat"
     ],
@@ -49913,7 +49940,7 @@
   },
   {
     "brand_name": "Corlift",
-    "power": "10 mg",
+    "power": "2.5 mg",
     "generic_names": [
       "Vericiguat"
     ],
@@ -49940,7 +49967,7 @@
   },
   {
     "brand_name": "Corovas",
-    "power": "5 mg",
+    "power": "20 mg",
     "generic_names": [
       "Rosuvastatin Calcium"
     ],
@@ -49958,7 +49985,7 @@
   },
   {
     "brand_name": "Corovas",
-    "power": "20 mg",
+    "power": "5 mg",
     "generic_names": [
       "Rosuvastatin Calcium"
     ],
@@ -50068,7 +50095,7 @@
   },
   {
     "brand_name": "Cortiflo",
-    "power": "6 mg",
+    "power": "24 mg",
     "generic_names": [
       "Deflazacort"
     ],
@@ -50077,7 +50104,7 @@
   },
   {
     "brand_name": "Cortiflo",
-    "power": "24 mg",
+    "power": "6 mg",
     "generic_names": [
       "Deflazacort"
     ],
@@ -50104,21 +50131,21 @@
   },
   {
     "brand_name": "Cortimax",
-    "power": "24 mg",
-    "generic_names": [
-      "Deflazacort"
-    ],
-    "manufacturer": "ACME Laboratories Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cortimax",
     "power": "6 mg/5 ml",
     "generic_names": [
       "Deflazacort"
     ],
     "manufacturer": "ACME Laboratories Ltd.",
     "dosage_form": "Oral Suspension"
+  },
+  {
+    "brand_name": "Cortimax",
+    "power": "24 mg",
+    "generic_names": [
+      "Deflazacort"
+    ],
+    "manufacturer": "ACME Laboratories Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Cortiment",
@@ -50222,7 +50249,7 @@
   },
   {
     "brand_name": "Corzil",
-    "power": "40 mg",
+    "power": "80 mg",
     "generic_names": [
       "Azilsartan Medoxomil"
     ],
@@ -50231,7 +50258,7 @@
   },
   {
     "brand_name": "Corzil",
-    "power": "80 mg",
+    "power": "40 mg",
     "generic_names": [
       "Azilsartan Medoxomil"
     ],
@@ -50326,7 +50353,7 @@
   },
   {
     "brand_name": "Cosec-MUPS",
-    "power": "20 mg",
+    "power": "40 mg",
     "generic_names": [
       "Omeprazole (MUPS tablet)"
     ],
@@ -50335,7 +50362,7 @@
   },
   {
     "brand_name": "Cosec-MUPS",
-    "power": "40 mg",
+    "power": "20 mg",
     "generic_names": [
       "Omeprazole (MUPS tablet)"
     ],
@@ -50436,7 +50463,7 @@
   },
   {
     "brand_name": "Cosmotil",
-    "power": "250 mg+62.5 mg",
+    "power": "500 mg+125 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -50446,7 +50473,7 @@
   },
   {
     "brand_name": "Cosmotil",
-    "power": "500 mg+125 mg",
+    "power": "250 mg+62.5 mg",
     "generic_names": [
       "Cefuroxime Axetil",
       "Clavulanic Acid"
@@ -50483,7 +50510,7 @@
   },
   {
     "brand_name": "Cosmozole",
-    "power": "20 mg",
+    "power": "40 mg",
     "generic_names": [
       "Esomeprazole"
     ],
@@ -50492,7 +50519,7 @@
   },
   {
     "brand_name": "Cosmozole",
-    "power": "40 mg",
+    "power": "20 mg",
     "generic_names": [
       "Esomeprazole"
     ],
@@ -50724,7 +50751,7 @@
   },
   {
     "brand_name": "Coveram",
-    "power": "4 mg+10 mg",
+    "power": "4 mg+5 mg",
     "generic_names": [
       "Perindopril Arginine",
       "Amlodipine"
@@ -50734,7 +50761,7 @@
   },
   {
     "brand_name": "Coveram",
-    "power": "4 mg+5 mg",
+    "power": "4 mg+10 mg",
     "generic_names": [
       "Perindopril Arginine",
       "Amlodipine"
@@ -51064,7 +51091,7 @@
   },
   {
     "brand_name": "CoxTop",
-    "power": "60 mg",
+    "power": "120 mg",
     "generic_names": [
       "Etoricoxib"
     ],
@@ -51082,7 +51109,7 @@
   },
   {
     "brand_name": "CoxTop",
-    "power": "120 mg",
+    "power": "60 mg",
     "generic_names": [
       "Etoricoxib"
     ],
@@ -51100,7 +51127,7 @@
   },
   {
     "brand_name": "Cozid",
-    "power": "250 mg/vial",
+    "power": "1 gm/vial",
     "generic_names": [
       "Ceftazidime Pentahydrate"
     ],
@@ -51118,7 +51145,7 @@
   },
   {
     "brand_name": "Cozid",
-    "power": "1 gm/vial",
+    "power": "250 mg/vial",
     "generic_names": [
       "Ceftazidime Pentahydrate"
     ],
@@ -51256,21 +51283,21 @@
   },
   {
     "brand_name": "Cpzith",
-    "power": "500 mg",
-    "generic_names": [
-      "Azithromycin Dihydrate"
-    ],
-    "manufacturer": "Cosmo Pharma Laboratories Ltd.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cpzith",
     "power": "200 mg/5 ml",
     "generic_names": [
       "Azithromycin Dihydrate"
     ],
     "manufacturer": "Cosmo Pharma Laboratories Ltd.",
     "dosage_form": "Powder for Suspension"
+  },
+  {
+    "brand_name": "Cpzith",
+    "power": "500 mg",
+    "generic_names": [
+      "Azithromycin Dihydrate"
+    ],
+    "manufacturer": "Cosmo Pharma Laboratories Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Cravacin",
@@ -52088,7 +52115,7 @@
   },
   {
     "brand_name": "Cytabin",
-    "power": "500 mg/vial",
+    "power": "1000 mg/vial",
     "generic_names": [
       "Cytarabine"
     ],
@@ -52097,7 +52124,7 @@
   },
   {
     "brand_name": "Cytabin",
-    "power": "1000 mg/vial",
+    "power": "500 mg/vial",
     "generic_names": [
       "Cytarabine"
     ],
@@ -52170,7 +52197,7 @@
   },
   {
     "brand_name": "Cytara",
-    "power": "100 mg/vial",
+    "power": "1000 mg/vial",
     "generic_names": [
       "Cytarabine"
     ],
@@ -52188,7 +52215,7 @@
   },
   {
     "brand_name": "Cytara",
-    "power": "1000 mg/vial",
+    "power": "100 mg/vial",
     "generic_names": [
       "Cytarabine"
     ],
@@ -52226,7 +52253,7 @@
   },
   {
     "brand_name": "Cytogem",
-    "power": "1 gm/26.3 ml",
+    "power": "200 mg/5.26 ml",
     "generic_names": [
       "Gemcitabine"
     ],
@@ -52235,7 +52262,7 @@
   },
   {
     "brand_name": "Cytogem",
-    "power": "200 mg/5.26 ml",
+    "power": "1 gm/26.3 ml",
     "generic_names": [
       "Gemcitabine"
     ],
@@ -52281,15 +52308,6 @@
   },
   {
     "brand_name": "Cytopag",
-    "power": "25 mg",
-    "generic_names": [
-      "Eltrombopag Olamine"
-    ],
-    "manufacturer": "Advanced Chemical Industries PLC.",
-    "dosage_form": "Tablet"
-  },
-  {
-    "brand_name": "Cytopag",
     "power": "50 mg",
     "generic_names": [
       "Eltrombopag Olamine"
@@ -52298,8 +52316,17 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Cytopag",
+    "power": "25 mg",
+    "generic_names": [
+      "Eltrombopag Olamine"
+    ],
+    "manufacturer": "Advanced Chemical Industries PLC.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Cytosor",
-    "power": "100 mg/vial",
+    "power": "500 mg/vial",
     "generic_names": [
       "Cytarabine"
     ],
@@ -52308,7 +52335,7 @@
   },
   {
     "brand_name": "Cytosor",
-    "power": "500 mg/vial",
+    "power": "100 mg/vial",
     "generic_names": [
       "Cytarabine"
     ],
@@ -52410,16 +52437,16 @@
   },
   {
     "brand_name": "D-Balance",
-    "power": "2000 IU/ml",
+    "power": "20000 IU",
     "generic_names": [
       "Cholecalciferol [Vitamin D3]"
     ],
     "manufacturer": "Square Pharmaceuticals PLC.",
-    "dosage_form": "Oral Solution"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "D-Balance",
-    "power": "20000 IU",
+    "power": "40000 IU",
     "generic_names": [
       "Cholecalciferol [Vitamin D3]"
     ],
@@ -57973,6 +58000,15 @@
     "dosage_form": "IV Injection"
   },
   {
+    "brand_name": "Deucitin",
+    "power": "6 mg",
+    "generic_names": [
+      "Deucravacitinib"
+    ],
+    "manufacturer": "One Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
     "brand_name": "Deucrava",
     "power": "6 mg",
     "generic_names": [
@@ -61197,7 +61233,7 @@
   },
   {
     "brand_name": "Diliner DR",
-    "power": "60 mg",
+    "power": "30 mg",
     "generic_names": [
       "Duloxetine Hydrochloride"
     ],
@@ -61206,7 +61242,7 @@
   },
   {
     "brand_name": "Diliner DR",
-    "power": "30 mg",
+    "power": "60 mg",
     "generic_names": [
       "Duloxetine Hydrochloride"
     ],
@@ -63103,6 +63139,15 @@
   },
   {
     "brand_name": "Doltro",
+    "power": "10 mg",
+    "generic_names": [
+      "Ketorolac Tromethamine"
+    ],
+    "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Doltro",
     "power": "30 mg/ml",
     "generic_names": [
       "Ketorolac Tromethamine"
@@ -63118,15 +63163,6 @@
     ],
     "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
     "dosage_form": "IM/IV Injection"
-  },
-  {
-    "brand_name": "Doltro",
-    "power": "10 mg",
-    "generic_names": [
-      "Ketorolac Tromethamine"
-    ],
-    "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
-    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Dolwin",
@@ -104922,6 +104958,16 @@
   },
   {
     "brand_name": "Improvent",
+    "power": "(2.5 mg+500 mcg)/3 ml",
+    "generic_names": [
+      "Salbutamol",
+      "Ipratropium (Solution for inhalation)"
+    ],
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "dosage_form": "Nebuliser Solution"
+  },
+  {
+    "brand_name": "Improvent",
     "power": "(100 mcg+20 mcg)/puff",
     "generic_names": [
       "Salbutamol",
@@ -105557,7 +105603,7 @@
   },
   {
     "brand_name": "Indula",
-    "power": "25 mcg",
+    "power": "200 mcg",
     "generic_names": [
       "Misoprostol"
     ],
@@ -105566,7 +105612,7 @@
   },
   {
     "brand_name": "Indula",
-    "power": "200 mcg",
+    "power": "25 mcg",
     "generic_names": [
       "Misoprostol"
     ],
@@ -107830,6 +107876,15 @@
     ],
     "manufacturer": "UniMed UniHealth Pharmaceuticals Ltd.",
     "dosage_form": "Sublingual Tablet"
+  },
+  {
+    "brand_name": "Ismonib",
+    "power": "80 mg",
+    "generic_names": [
+      "Osimertinib"
+    ],
+    "manufacturer": "One Pharma Ltd.",
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Isoben",
@@ -157721,6 +157776,15 @@
     "dosage_form": "Tablet"
   },
   {
+    "brand_name": "Osedan",
+    "power": "4 mg/5 ml",
+    "generic_names": [
+      "Ondansetron"
+    ],
+    "manufacturer": "Euro Pharma Ltd.",
+    "dosage_form": "Oral Solution"
+  },
+  {
     "brand_name": "Oseflu",
     "power": "75 mg",
     "generic_names": [
@@ -158084,15 +158148,6 @@
   },
   {
     "brand_name": "Osteo-D",
-    "power": "2000 IU",
-    "generic_names": [
-      "Cholecalciferol [Vitamin D3]"
-    ],
-    "manufacturer": "Incepta Pharmaceuticals Ltd.",
-    "dosage_form": "Chewable Tablet"
-  },
-  {
-    "brand_name": "Osteo-D",
     "power": "200 IU/ml",
     "generic_names": [
       "Cholecalciferol [Vitamin D3]"
@@ -158108,6 +158163,15 @@
     ],
     "manufacturer": "Incepta Pharmaceuticals Ltd.",
     "dosage_form": "Injectable Solution (Oral & IM)"
+  },
+  {
+    "brand_name": "Osteo-D",
+    "power": "2000 IU",
+    "generic_names": [
+      "Cholecalciferol [Vitamin D3]"
+    ],
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "dosage_form": "Chewable Tablet"
   },
   {
     "brand_name": "Osteo-D Max",
@@ -199948,6 +200012,15 @@
     "dosage_form": "Topical Suspension"
   },
   {
+    "brand_name": "Spinoset",
+    "power": "0.9% w/w",
+    "generic_names": [
+      "Spinosad"
+    ],
+    "manufacturer": "Euro Pharma Ltd.",
+    "dosage_form": "Topical Suspension"
+  },
+  {
     "brand_name": "Spiretic",
     "power": "25 mg",
     "generic_names": [
@@ -211872,6 +211945,16 @@
     "dosage_form": "Ophthalmic Ointment"
   },
   {
+    "brand_name": "Tobrin-D",
+    "power": "0.1%+0.3%",
+    "generic_names": [
+      "Dexamethasone",
+      "Tobramycin"
+    ],
+    "manufacturer": "UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "Ophthalmic Suspension"
+  },
+  {
     "brand_name": "Tocef",
     "power": "200 mg",
     "generic_names": [
@@ -213793,6 +213876,24 @@
     ],
     "manufacturer": "Renata PLC.",
     "dosage_form": "Syrup"
+  },
+  {
+    "brand_name": "Totinib",
+    "power": "5 mg",
+    "generic_names": [
+      "Tofacitinib"
+    ],
+    "manufacturer": "One Pharma Ltd.",
+    "dosage_form": "Tablet"
+  },
+  {
+    "brand_name": "Totinib XR",
+    "power": "11 mg",
+    "generic_names": [
+      "Tofacitinib"
+    ],
+    "manufacturer": "One Pharma Ltd.",
+    "dosage_form": "Tablet (Extended Release)"
   },
   {
     "brand_name": "Totofer",
@@ -219573,6 +219674,15 @@
     "dosage_form": "Syrup"
   },
   {
+    "brand_name": "Unimol GFS",
+    "power": "0.5%",
+    "generic_names": [
+      "Timolol Maleate"
+    ],
+    "manufacturer": "UNIDO Pharmaceuticals Ltd.",
+    "dosage_form": "Ophthalmic Solution"
+  },
+  {
     "brand_name": "Union's Whit Field",
     "power": "6%+3%",
     "generic_names": [
@@ -219873,6 +219983,15 @@
       "Upadacitinib"
     ],
     "manufacturer": "Delta Pharma PLC.",
+    "dosage_form": "Tablet (Extended Release)"
+  },
+  {
+    "brand_name": "Upada XR",
+    "power": "15 mg",
+    "generic_names": [
+      "Upadacitinib"
+    ],
+    "manufacturer": "One Pharma Ltd.",
     "dosage_form": "Tablet (Extended Release)"
   },
   {
@@ -222237,6 +222356,15 @@
     ],
     "manufacturer": "Popular Pharmaceuticals PLC.",
     "dosage_form": "IV Injection"
+  },
+  {
+    "brand_name": "Vasepa",
+    "power": "1 gm",
+    "generic_names": [
+      "Icosapent Ethyl"
+    ],
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Vasoactin",
@@ -238829,6 +238957,15 @@
     "dosage_form": "Syrup"
   },
   {
+    "brand_name": "Alzicap",
+    "power": "120 mg",
+    "generic_names": [
+      "Ginkgo Biloba"
+    ],
+    "manufacturer": "Grain Plus Laboratories (UNANI)",
+    "dosage_form": "Capsule"
+  },
+  {
     "brand_name": "AmCivit",
     "power": "(3.03 ml+0.12 gm)/5 ml",
     "generic_names": [
@@ -239407,15 +239544,6 @@
   },
   {
     "brand_name": "Bioglo",
-    "power": "2500 mcg",
-    "generic_names": [
-      "Biotin"
-    ],
-    "manufacturer": "Drug International Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Bioglo",
     "power": "1000 mcg",
     "generic_names": [
       "Biotin"
@@ -239424,8 +239552,17 @@
     "dosage_form": "Capsule"
   },
   {
+    "brand_name": "Bioglo",
+    "power": "2500 mcg",
+    "generic_names": [
+      "Biotin"
+    ],
+    "manufacturer": "Drug International Ltd.",
+    "dosage_form": "Capsule"
+  },
+  {
     "brand_name": "Biogut",
-    "power": "250 mg (5 billion CFU)",
+    "power": "500 mg (10 billion CFU)",
     "generic_names": [
       "Saccharomyces Boulardii"
     ],
@@ -239434,7 +239571,7 @@
   },
   {
     "brand_name": "Biogut",
-    "power": "500 mg (10 billion CFU)",
+    "power": "250 mg (5 billion CFU)",
     "generic_names": [
       "Saccharomyces Boulardii"
     ],
@@ -239452,7 +239589,7 @@
   },
   {
     "brand_name": "Bioprem",
-    "power": "5000 mcg",
+    "power": "10000 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -239461,7 +239598,7 @@
   },
   {
     "brand_name": "Bioprem",
-    "power": "10000 mcg",
+    "power": "5000 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -239524,7 +239661,7 @@
   },
   {
     "brand_name": "Biotin",
-    "power": "2500 mcg",
+    "power": "5000 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -239533,7 +239670,7 @@
   },
   {
     "brand_name": "Biotin",
-    "power": "5000 mcg",
+    "power": "2500 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -239614,7 +239751,7 @@
   },
   {
     "brand_name": "Branolex",
-    "power": "60 mg",
+    "power": "120 mg",
     "generic_names": [
       "Ginkgo Biloba"
     ],
@@ -239623,7 +239760,7 @@
   },
   {
     "brand_name": "Branolex",
-    "power": "120 mg",
+    "power": "60 mg",
     "generic_names": [
       "Ginkgo Biloba"
     ],
@@ -239866,7 +240003,7 @@
       "Sharbat Musaffi"
     ],
     "manufacturer": "The IBN SINA Natural Medicine Ltd.",
-    "dosage_form": "Syrup"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Chirol",
@@ -239875,7 +240012,7 @@
       "Sharbat Musaffi"
     ],
     "manufacturer": "The IBN SINA Natural Medicine Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Chirolin",
@@ -240213,7 +240350,7 @@
   },
   {
     "brand_name": "Decaren",
-    "power": "200 mg",
+    "power": "100 mg",
     "generic_names": [
       "Ubidecarenone [Coenzyme Q10]"
     ],
@@ -240222,7 +240359,7 @@
   },
   {
     "brand_name": "Decaren",
-    "power": "60 mg",
+    "power": "100 mg",
     "generic_names": [
       "Ubidecarenone [Coenzyme Q10]"
     ],
@@ -240455,6 +240592,15 @@
     "dosage_form": "Capsule"
   },
   {
+    "brand_name": "Dryco",
+    "power": "",
+    "generic_names": [
+      "Ejaz"
+    ],
+    "manufacturer": "Grain Plus Laboratories (UNANI)",
+    "dosage_form": "Syrup"
+  },
+  {
     "brand_name": "Dubarel",
     "power": "",
     "generic_names": [
@@ -240564,7 +240710,7 @@
   },
   {
     "brand_name": "E-build",
-    "power": "400 IU",
+    "power": "200 IU",
     "generic_names": [
       "Vitamin E [Alpha Tocopherol Acetate]"
     ],
@@ -240573,11 +240719,29 @@
   },
   {
     "brand_name": "E-build",
-    "power": "200 IU",
+    "power": "400 IU",
     "generic_names": [
       "Vitamin E [Alpha Tocopherol Acetate]"
     ],
     "manufacturer": "DBL Pharmaceuticals Ltd.",
+    "dosage_form": "Capsule"
+  },
+  {
+    "brand_name": "E-Cap",
+    "power": "200 IU",
+    "generic_names": [
+      "Vitamin E [Alpha Tocopherol Acetate]"
+    ],
+    "manufacturer": "Drug International Ltd.",
+    "dosage_form": "Capsule"
+  },
+  {
+    "brand_name": "E-Cap",
+    "power": "400 IU",
+    "generic_names": [
+      "Vitamin E [Alpha Tocopherol Acetate]"
+    ],
+    "manufacturer": "Drug International Ltd.",
     "dosage_form": "Capsule"
   },
   {
@@ -240590,26 +240754,8 @@
     "dosage_form": "Capsule"
   },
   {
-    "brand_name": "E-Cap",
-    "power": "200 IU",
-    "generic_names": [
-      "Vitamin E [Alpha Tocopherol Acetate]"
-    ],
-    "manufacturer": "Drug International Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "E-Cap",
-    "power": "400 IU",
-    "generic_names": [
-      "Vitamin E [Alpha Tocopherol Acetate]"
-    ],
-    "manufacturer": "Drug International Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
     "brand_name": "E-Cap N",
-    "power": "200 IU",
+    "power": "400 IU",
     "generic_names": [
       "d-Alpha Tocopherol [Natural Vitamin E]"
     ],
@@ -240618,7 +240764,7 @@
   },
   {
     "brand_name": "E-Cap N",
-    "power": "400 IU",
+    "power": "200 IU",
     "generic_names": [
       "d-Alpha Tocopherol [Natural Vitamin E]"
     ],
@@ -240663,7 +240809,7 @@
   },
   {
     "brand_name": "E-Gold",
-    "power": "400 IU",
+    "power": "200 IU",
     "generic_names": [
       "Vitamin E [Alpha Tocopherol Acetate]"
     ],
@@ -240672,7 +240818,7 @@
   },
   {
     "brand_name": "E-Gold",
-    "power": "200 IU",
+    "power": "400 IU",
     "generic_names": [
       "Vitamin E [Alpha Tocopherol Acetate]"
     ],
@@ -240834,7 +240980,7 @@
   },
   {
     "brand_name": "Enzy Q",
-    "power": "100 mg",
+    "power": "200 mg",
     "generic_names": [
       "Ubidecarenone [Coenzyme Q10]"
     ],
@@ -240843,7 +240989,7 @@
   },
   {
     "brand_name": "Enzy Q",
-    "power": "200 mg",
+    "power": "100 mg",
     "generic_names": [
       "Ubidecarenone [Coenzyme Q10]"
     ],
@@ -240922,7 +241068,7 @@
     "generic_names": [
       "Unani blood purifier"
     ],
-    "manufacturer": "The IBN SINA Natural Medicine Ltd.",
+    "manufacturer": "Hamdard Laboratories (WAQF) BD",
     "dosage_form": "Semisolid Preparation"
   },
   {
@@ -240931,7 +241077,7 @@
     "generic_names": [
       "Unani blood purifier"
     ],
-    "manufacturer": "Hamdard Laboratories (WAQF) BD",
+    "manufacturer": "The IBN SINA Natural Medicine Ltd.",
     "dosage_form": "Semisolid Preparation"
   },
   {
@@ -240982,7 +241128,7 @@
   },
   {
     "brand_name": "Evit",
-    "power": "400 mg",
+    "power": "200 mg",
     "generic_names": [
       "Vitamin E [Alpha Tocopherol Acetate]"
     ],
@@ -240991,7 +241137,7 @@
   },
   {
     "brand_name": "Evit",
-    "power": "200 mg",
+    "power": "400 mg",
     "generic_names": [
       "Vitamin E [Alpha Tocopherol Acetate]"
     ],
@@ -241172,7 +241318,7 @@
   },
   {
     "brand_name": "Ferti-Q",
-    "power": "100 mg",
+    "power": "200 mg",
     "generic_names": [
       "Ubidecarenone [Coenzyme Q10]"
     ],
@@ -241181,7 +241327,7 @@
   },
   {
     "brand_name": "Ferti-Q",
-    "power": "200 mg",
+    "power": "100 mg",
     "generic_names": [
       "Ubidecarenone [Coenzyme Q10]"
     ],
@@ -241347,7 +241493,7 @@
   },
   {
     "brand_name": "Floriz",
-    "power": "2500 mcg",
+    "power": "1000 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -241356,7 +241502,7 @@
   },
   {
     "brand_name": "Floriz",
-    "power": "1000 mcg",
+    "power": "2500 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -241395,7 +241541,7 @@
   },
   {
     "brand_name": "FoliHair",
-    "power": "5000 mcg",
+    "power": "1000 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -241404,7 +241550,7 @@
   },
   {
     "brand_name": "FoliHair",
-    "power": "1000 mcg",
+    "power": "5000 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -241651,7 +241797,7 @@
   },
   {
     "brand_name": "Giloba",
-    "power": "60 mg",
+    "power": "120 mg",
     "generic_names": [
       "Ginkgo Biloba"
     ],
@@ -241660,7 +241806,7 @@
   },
   {
     "brand_name": "Giloba",
-    "power": "120 mg",
+    "power": "60 mg",
     "generic_names": [
       "Ginkgo Biloba"
     ],
@@ -241725,12 +241871,12 @@
   },
   {
     "brand_name": "Gingoba",
-    "power": "60 mg",
+    "power": "40 mg",
     "generic_names": [
       "Ginkgo Biloba"
     ],
     "manufacturer": "The IBN SINA Natural Medicine Ltd.",
-    "dosage_form": "Capsule"
+    "dosage_form": "Tablet"
   },
   {
     "brand_name": "Gingoba",
@@ -241743,12 +241889,12 @@
   },
   {
     "brand_name": "Gingoba",
-    "power": "40 mg",
+    "power": "60 mg",
     "generic_names": [
       "Ginkgo Biloba"
     ],
     "manufacturer": "The IBN SINA Natural Medicine Ltd.",
-    "dosage_form": "Tablet"
+    "dosage_form": "Capsule"
   },
   {
     "brand_name": "Gingobex",
@@ -241915,7 +242061,7 @@
   },
   {
     "brand_name": "Glowtin",
-    "power": "2500 mcg",
+    "power": "1000 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -241924,7 +242070,7 @@
   },
   {
     "brand_name": "Glowtin",
-    "power": "1000 mcg",
+    "power": "2500 mcg",
     "generic_names": [
       "Biotin"
     ],
@@ -241997,6 +242143,15 @@
     ],
     "manufacturer": "Incepta Pharmaceuticals Ltd.",
     "dosage_form": "Capsule"
+  },
+  {
+    "brand_name": "Gpton",
+    "power": "",
+    "generic_names": [
+      "Sharbat Misali"
+    ],
+    "manufacturer": "Grain Plus Laboratories (UNANI)",
+    "dosage_form": "Syrup"
   },
   {
     "brand_name": "Green Gold",
@@ -242324,15 +242479,6 @@
   },
   {
     "brand_name": "Hepanor",
-    "power": "500 mg",
-    "generic_names": [
-      "Silymarin [Dried extract of milk thistle fruits]"
-    ],
-    "manufacturer": "Drug International Ltd.",
-    "dosage_form": "Capsule"
-  },
-  {
-    "brand_name": "Hepanor",
     "power": "70 mg",
     "generic_names": [
       "Silymarin [Dried extract of milk thistle fruits]"
@@ -242341,12 +242487,12 @@
     "dosage_form": "Capsule"
   },
   {
-    "brand_name": "Hepasil",
+    "brand_name": "Hepanor",
     "power": "500 mg",
     "generic_names": [
       "Silymarin [Dried extract of milk thistle fruits]"
     ],
-    "manufacturer": "SB Laboratories Ltd.",
+    "manufacturer": "Drug International Ltd.",
     "dosage_form": "Capsule"
   },
   {
@@ -242361,6 +242507,15 @@
   {
     "brand_name": "Hepasil",
     "power": "70 mg",
+    "generic_names": [
+      "Silymarin [Dried extract of milk thistle fruits]"
+    ],
+    "manufacturer": "SB Laboratories Ltd.",
+    "dosage_form": "Capsule"
+  },
+  {
+    "brand_name": "Hepasil",
+    "power": "500 mg",
     "generic_names": [
       "Silymarin [Dried extract of milk thistle fruits]"
     ],
@@ -247215,6 +247370,15 @@
     ],
     "manufacturer": "The IBN SINA Natural Medicine Ltd.",
     "dosage_form": "Ointment"
+  },
+  {
+    "brand_name": "Vulga",
+    "power": "",
+    "generic_names": [
+      "Sharbat Chylosin"
+    ],
+    "manufacturer": "Grain Plus Laboratories (UNANI)",
+    "dosage_form": "Liquid"
   },
   {
     "brand_name": "Welgut",
